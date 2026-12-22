@@ -2,13 +2,11 @@ import re
 import time
 
 from .benchmark import uji_performa
-from .data_loader import muat_graf, muat_paket, simpan_paket
+from .data_loader import LogPermanen, muat_graf, muat_paket, simpan_paket
 from .paket import Paket
 from .struktur_data import LinkedList
 
-
 def pilih_gedung(graf, judul, default=None):
-    """Menampilkan daftar gedung bernomor, mengembalikan nama yang dipilih."""
     print(f"\n{judul}")
     for no, nama in enumerate(graf.names, 1):
         print(f"{no:>3}. {nama}")
@@ -109,7 +107,8 @@ def proses_antrean(tabel, graf, antrean, log):
 def main():
     graf = muat_graf()
     tabel, antrean, urutan = muat_paket()
-    log = LinkedList()
+    log = LogPermanen()
+    tersimpan = log.size
     tersimpan = 0
     while True:
         if log.size > tersimpan:     # setiap perubahan tercatat di log

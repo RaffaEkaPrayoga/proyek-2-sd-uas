@@ -1,5 +1,6 @@
 import csv
 from pathlib import Path
+from datetime import datetime
 
 from .graph import Graph
 from .hash_table import HashTable
@@ -48,3 +49,17 @@ def simpan_paket(tabel, urutan):
             if paket is not None and not tertulis.search(resi):
                 w.writerow({"nomor_resi": resi, **{k: getattr(paket, k) for k in KOLOM[1:]}})
                 tertulis.insert(resi, True)
+
+LOG = DATA / "log_pengiriman.txt"
+class LogPermanen(LinkedList):
+    def _init_(self):
+        super()._init_()
+        if LOG.exists():
+            for baris in LOG.read_text(encoding="utf-8").splitlines():
+                super().append(baris)          # muat saja, tanpa menulis ulang
+
+    def append(self, pesan):
+        catatan = f"{datetime.now():%Y-%m-%d %H:%M:%S} | {pesan}"
+        super().append(catatan)
+        with open(LOG, "a", encoding="utf-8") as f:
+            f.write(catatan + "\n")
