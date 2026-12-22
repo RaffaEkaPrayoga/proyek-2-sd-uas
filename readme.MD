@@ -1,7 +1,7 @@
 # 🎓 CampusLogix — Sistem Logistik Kampus
 
 <p align="center">
-  **PROYEK 2 STRUKTUR DATA**
+  PROYEK 2 STRUKTUR DATA
   
   Sistem Pengelolaan dan Distribusi Paket di Lingkungan Kampus
 </p>
