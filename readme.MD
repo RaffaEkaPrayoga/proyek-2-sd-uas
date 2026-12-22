@@ -60,6 +60,9 @@ proyek-2/
 │   ├── buat_hasil.py
 │   │
 │   └── campuslogix/
+│       ├── paket.py
+│       ├── resi.py
+│       ├── visual.py
 │       ├── struktur_data.py
 │       ├── hash_table.py
 │       ├── graph.py
@@ -70,6 +73,7 @@ proyek-2/
 ├── test/
 │   ├── test_hash_table.py
 │   ├── test_graph.py
+│   ├── test_paket.py
 │   └── konteks.py
 │
 ├── pyproject.toml
@@ -84,6 +88,9 @@ proyek-2/
 | `results/` | Menyimpan hasil pengujian resizing Hash Table dan traversal Graph. |
 | `src/main.py` | Entry point untuk menjalankan aplikasi utama. |
 | `src/buat_hasil.py` | Menjalankan pengujian dan memperbarui hasil pada folder `results/`. |
+| `paket.py` | Data paket dan daftar status. |
+| `visual.py` | Menggambar peta dan rute ke berkas SVG di `results/`. |
+| `resi.py` | Pembuatan nomor resi otomatis dengan fungsi hash. |
 | `struktur_data.py` | Implementasi Linked List, Queue, dan Stack. |
 | `hash_table.py` | Implementasi Hash Table dengan metode Separate Chaining. |
 | `graph.py` | Implementasi Graph menggunakan Adjacency List serta BFS dan DFS. |
@@ -105,7 +112,7 @@ git clone <URL-REPOSITORY>
 **2. Masuk ke direktori proyek**
 
 ```bash
-cd proyek-2
+cd proyek-2-sd-uas-main
 ```
 
 **3. Jalankan aplikasi utama**
@@ -139,6 +146,24 @@ Setelah instalasi berhasil, aplikasi dapat dijalankan melalui perintah:
 ```bash
 campuslogix
 ```
+
+## 📋 Menu Aplikasi
+
+1. Cari paket (menampilkan nilai hash, indeks bucket, isi chain)
+2. Lacak & antar paket
+3. Tambah paket (nomor resi dibuat otomatis)
+4. Ubah status
+5. Hapus paket
+6. Proses antrean berikutnya
+7. Bandingkan BFS & DFS
+8. Uji performa resizing
+9. Lihat log
+0. Keluar
+
+### Pembuatan Nomor Resi
+
+`XXXX = hash(pengirim|penerima|tujuan|berat|percobaan) mod 10000`, menghasilkan `KRM-TAHUN-XXXX`.
+Jika resi sudah dipakai, `percobaan` dinaikkan. Kapasitas: 10.000 resi per tahun.
 
 ## 💾 Penyimpanan Data
 

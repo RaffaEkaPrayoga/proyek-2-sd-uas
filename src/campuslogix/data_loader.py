@@ -34,7 +34,7 @@ def muat_paket():
         paket = Paket(**r)
         tabel.insert(resi, paket)
         urutan.append(resi)
-        if paket.status in ("Menunggu", "Dalam Antrean"):
+        if not paket.selesai():
             antrean.enqueue(resi)
     return tabel, antrean, urutan
 
@@ -52,8 +52,8 @@ def simpan_paket(tabel, urutan):
 
 LOG = DATA / "log_pengiriman.txt"
 class LogPermanen(LinkedList):
-    def _init_(self):
-        super()._init_()
+    def __init__(self):
+        super().__init__()
         if LOG.exists():
             for baris in LOG.read_text(encoding="utf-8").splitlines():
                 super().append(baris)          # muat saja, tanpa menulis ulang

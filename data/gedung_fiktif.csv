@@ -1,21 +1,21 @@
-id_gedung,nama_gedung
-V01,Pos Utama
-V02,Gedung Rektorat Garuda
-V03,Perpustakaan Cakrawala
-V04,Gedung Teknik Komputasi
-V05,Gedung Sains Terapan
-V06,Gedung Ekonomi Samudra
-V07,Gedung Hukum Keadilan
-V08,Gedung Pendidikan Pelita
-V09,Gedung Psikologi Harmoni
-V10,Gedung Pertanian Lestari
-V11,Gedung Kesehatan Sehati
-V12,Aula Merdeka
-V13,Masjid Al-Hikmah
-V14,Student Center
-V15,Kantin Sentral
-V16,Laboratorium Terpadu
-V17,Gedung Pascasarjana Bhakti
-V18,Asrama Melati
-V19,GOR Rajawali
-V20,Klinik Kampus
+id_gedung,nama_gedung,x,y
+V01,Pos Utama,1070,395
+V02,Gedung Rektorat Garuda,889,575
+V03,Perpustakaan Cakrawala,797,322
+V04,Gedung Teknik Komputasi,605,126
+V05,Gedung Sains Terapan,268,198
+V06,Gedung Ekonomi Samudra,1106,986
+V07,Gedung Hukum Keadilan,1083,1157
+V08,Gedung Pendidikan Pelita,746,1124
+V09,Gedung Psikologi Harmoni,420,1142
+V10,Gedung Pertanian Lestari,265,450
+V11,Gedung Kesehatan Sehati,139,1134
+V12,Aula Merdeka,1038,821
+V13,Masjid Al-Hikmah,1292,885
+V14,Student Center,1169,603
+V15,Kantin Sentral,1104,754
+V16,Laboratorium Terpadu,485,290
+V17,Gedung Pascasarjana Bhakti,782,864
+V18,Asrama Melati,413,692
+V19,GOR Rajawali,680,697
+V20,Klinik Kampus,243,923

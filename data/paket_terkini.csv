@@ -1,7 +1,7 @@
 nomor_resi,pengirim,penerima,gedung_tujuan,berat_kg,status
 KRM-2026-1333,Intan Anggraini,Nadia Putri,Gedung Pascasarjana Bhakti,3.28,Terkirim
-KRM-2026-7430,Eka Ramadhan,Fajar Lubis,GOR Rajawali,9.83,Dalam Pengiriman
-KRM-2026-6190,Citra Ramadhan,Dimas Maulana,Gedung Kesehatan Sehati,2.3,Menunggu
+KRM-2026-7430,Eka Ramadhan,Fajar Lubis,GOR Rajawali,9.83,Terkirim
+KRM-2026-6190,Citra Ramadhan,Dimas Maulana,Gedung Kesehatan Sehati,2.3,Dalam Antrean
 KRM-2026-1573,Ahmad Hasibuan,Yuni Putri,Gedung Rektorat Garuda,12.12,Dalam Antrean
 KRM-2026-2903,Dewi Putri,Dimas Nasution,Student Center,2.79,Dalam Antrean
 KRM-2026-1052,Indra Ramadhan,Maya Lubis,Gedung Psikologi Harmoni,3.48,Menunggu
@@ -22,8 +22,8 @@ KRM-2026-1130,Rizki Siregar,Joko Lubis,Masjid Al-Hikmah,7.87,Dalam Pengiriman
 KRM-2026-9271,Nadia Pratama,Zahra Nasution,Gedung Ekonomi Samudra,4.17,Dalam Antrean
 KRM-2026-1792,Ahmad Hasibuan,Indra Siregar,GOR Rajawali,11.64,Terkirim
 KRM-2026-2352,Lestari Harahap,Rahmat Putri,Laboratorium Terpadu,4.8,Dalam Antrean
-KRM-2026-6255,Rani Nasution,Citra Maulana,Perpustakaan Cakrawala,7.92,Menunggu
-KRM-2026-2817,Taufik Hasibuan,Wahyu Lubis,Gedung Psikologi Harmoni,6.23,Menunggu
+KRM-2026-6255,Rani Nasution,Citra Maulana,Perpustakaan Cakrawala,7.92,Terkirim
+KRM-2026-2817,Taufik Hasibuan,Wahyu Lubis,Gedung Psikologi Harmoni,6.23,Terkirim
 KRM-2026-4201,Khairul Hasibuan,Eka Hidayat,Perpustakaan Cakrawala,3.74,Dalam Antrean
 KRM-2026-8431,Citra Wulandari,Joko Sari,Perpustakaan Cakrawala,3.37,Menunggu
 KRM-2026-6250,Citra Sari,Khairul Anggraini,GOR Rajawali,1.77,Menunggu

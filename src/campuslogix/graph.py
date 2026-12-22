@@ -18,8 +18,10 @@ class Graph:
         self.adj[i].append((j, jarak))
         self.adj[j].append((i, jarak))
 
-    def bfs(self, start, goal):
-        s, g = self.index.search(start), self.index.search(goal)
+    def bfs(self, start, goal=None):
+        """Tanpa goal: telusuri seluruh gedung yang terjangkau."""
+        s = self.index.search(start)
+        g = None if goal is None else self.index.search(goal)
         parent = [None] * len(self.names)
         visited = [False] * len(self.names)
         visited[s] = True

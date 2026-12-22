@@ -8,14 +8,36 @@ class HashTable:
         self.size = 0
         self.buckets = [None] * capacity
 
-    def _hash(self, key):
+    def nilai_hash(self, key):
         # Polynomial rolling hash: posisi tiap karakter ikut berpengaruh
         h = 0
         for ch in key:
             h = (h * 131 + ord(ch)) & 0xFFFFFFFF
         # Lipat bit atas ke bit bawah karena kapasitas berupa pangkat 2
         h ^= h >> 16
-        return h % self.capacity
+        return h
+
+    def _hash(self, key):
+        return self.nilai_hash(key) % self.capacity
+
+    def search_info(self, key):
+        """Kembalikan (value, indeks bucket, jumlah perbandingan)."""
+        i = self._hash(key)
+        cur, banding = self.buckets[i], 0
+        while cur:
+            banding += 1
+            if cur.key == key:
+                return cur.value, i, banding
+            cur = cur.next
+        return None, i, banding
+
+    def chain(self, indeks):
+        """Daftar key pada satu bucket."""
+        cur, keys = self.buckets[indeks], []
+        while cur:
+            keys.append(cur.key)
+            cur = cur.next
+        return keys
 
     def load_factor(self):
         return self.size / self.capacity

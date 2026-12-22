@@ -1,3 +1,6 @@
+STATUS = ("Menunggu", "Dalam Antrean", "Dalam Pengiriman", "Terkirim", "Dibatalkan")
+
+
 class Paket:
     __slots__ = ("pengirim", "penerima", "gedung_tujuan", "berat_kg", "status")
 
