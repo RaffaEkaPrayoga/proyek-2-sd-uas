@@ -19,7 +19,6 @@ class Graph:
         self.adj[j].append((i, jarak))
 
     def bfs(self, start, goal):
-        """Rute dengan transit paling sedikit. Hasil: (rute, urutan_kunjungan)."""
         s, g = self.index.search(start), self.index.search(goal)
         parent = [None] * len(self.names)
         visited = [False] * len(self.names)
@@ -42,7 +41,6 @@ class Graph:
         return None, urutan
 
     def dfs(self, start):
-        """Urutan kunjungan semua gedung yang terjangkau."""
         visited = [False] * len(self.names)
         st, urutan = Stack(), []
         st.push(self.index.search(start))
@@ -58,7 +56,6 @@ class Graph:
         return urutan
 
     def rute_dfs(self, start, goal):
-        """Jalur pertama yang ditemukan DFS menuju tujuan (belum tentu terpendek)."""
         g = self.index.search(goal)
         parent = [None] * len(self.names)
         visited = [False] * len(self.names)

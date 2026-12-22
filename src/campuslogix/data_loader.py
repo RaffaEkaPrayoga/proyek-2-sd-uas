@@ -3,6 +3,7 @@ from pathlib import Path
 
 from .graph import Graph
 from .hash_table import HashTable
+from .paket import Paket
 from .struktur_data import LinkedList, Queue
 
 DATA = Path(__file__).resolve().parents[2] / "data"
@@ -26,20 +27,18 @@ def muat_graf():
 
 
 def muat_paket():
-    """Memakai data terkini bila sudah ada, jika belum memakai dataset asli."""
     tabel, antrean, urutan = HashTable(), Queue(), LinkedList()
     for r in baca_csv(TERKINI if (DATA / TERKINI).exists() else ASLI):
         resi = r.pop("nomor_resi")
-        r["berat_kg"] = float(r["berat_kg"])
-        tabel.insert(resi, r)
+        paket = Paket(**r)
+        tabel.insert(resi, paket)
         urutan.append(resi)
-        if r["status"] in ("Menunggu", "Dalam Antrean"):
+        if paket.status in ("Menunggu", "Dalam Antrean"):
             antrean.enqueue(resi)
     return tabel, antrean, urutan
 
 
 def simpan_paket(tabel, urutan):
-    """Menulis isi Hash Table ke CSV sesuai urutan awal."""
     tertulis = HashTable()
     with open(DATA / TERKINI, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=KOLOM)
@@ -47,5 +46,5 @@ def simpan_paket(tabel, urutan):
         for resi in urutan:
             paket = tabel.search(resi)
             if paket is not None and not tertulis.search(resi):
-                w.writerow({"nomor_resi": resi, **paket})
+                w.writerow({"nomor_resi": resi, **{k: getattr(paket, k) for k in KOLOM[1:]}})
                 tertulis.insert(resi, True)

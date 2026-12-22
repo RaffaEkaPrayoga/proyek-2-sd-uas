@@ -1,4 +1,3 @@
-"""Menyimpan hasil pengujian ke folder results/ (interaktif)."""
 import contextlib
 import io
 from pathlib import Path

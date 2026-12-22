@@ -41,4 +41,46 @@ def uji_performa():
           f"collision={t.collisions()}, chain terpanjang={t.longest_chain()}")
     print(f"Total waktu insert (tanpa rehash): {waktu_insert * 1000:.3f} ms")
     print(f"Rata-rata pencarian akhir        : {waktu_cari(t, keys):.3f} us")
-    print(f"Total durasi pengujian           : {time.perf_counter() - awal:.2f} detik")
+    uji_load_factor(data)
+    bandingkan_hash(data)
+    print(f"\nTotal durasi pengujian: {time.perf_counter() - awal:.2f} detik")
+
+
+def rata_banding(tabel):
+    total = 0
+    for cur in tabel.buckets:
+        posisi = 0
+        while cur:
+            posisi += 1
+            total += posisi
+            cur = cur.next
+    return total / tabel.size
+
+
+def uji_load_factor(data):
+    """Data sama, ukuran tabel berbeda, tanpa resize."""
+    keys = [r["nomor_resi"] for r in data]
+    print("\nPENGARUH LOAD FACTOR (1000 data, tanpa resizing)")
+    print(f"{'ukuran':>7} {'load factor':>12} {'collision':>10} {'chain maks':>11} "
+          f"{'rata banding':>13} {'cari (us)':>10}")
+    for m in (4, 16, 64, 256, 1024, 2048):
+        t = HashTable(m, max_load=float("inf"))
+        for k in keys:
+            t.insert(k, True)
+        print(f"{m:>7} {t.load_factor():>12.2f} {t.collisions():>10} {t.longest_chain():>11} "
+              f"{rata_banding(t):>13.2f} {waktu_cari(t, keys, 10):>10.3f}")
+
+
+class HashJumlahAscii(HashTable):
+    """Pembanding: hash naif berupa jumlah kode ASCII."""
+    def _hash(self, key):
+        return sum(map(ord, key)) % self.capacity
+
+
+def bandingkan_hash(data):
+    print("\nPERBANDINGAN FUNGSI HASH (1000 data, ukuran 2048)")
+    for nama, kelas in (("Jumlah ASCII", HashJumlahAscii), ("Polynomial rolling", HashTable)):
+        t = kelas(2048)
+        for r in data:
+            t.insert(r["nomor_resi"], True)
+        print(f"{nama:<20} collision={t.collisions():>4}  chain maks={t.longest_chain()}")

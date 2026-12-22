@@ -25,7 +25,6 @@ class LinkedList:
 
 
 class Queue(LinkedList):
-    """Antrean FIFO: enqueue di ekor, dequeue di kepala, keduanya O(1)."""
     def enqueue(self, data):
         self.append(data)
 
@@ -41,7 +40,6 @@ class Queue(LinkedList):
 
 
     def remove(self, data):
-        """Mengeluarkan satu data dari tengah antrean, O(n)."""
         prev, cur = None, self.head
         while cur:
             if cur.key == data:
@@ -58,7 +56,6 @@ class Queue(LinkedList):
 
 
 class Stack:
-    """LIFO, dipakai untuk DFS."""
     def __init__(self):
         self.top = None
 
