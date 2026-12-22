@@ -1,9 +1,50 @@
+import time
+
 from .benchmark import uji_performa
 from .data_loader import muat_graf, muat_paket, simpan_paket
 from .struktur_data import LinkedList
 
 
-def lacak(tabel, graf, log):
+def pilih_gedung(graf, judul, default=None):
+    print(f"\n{judul}")
+    for no, nama in enumerate(graf.names, 1):
+        print(f"{no:>3}. {nama}")
+    while True:
+        petunjuk = f" [Enter = {default}]" if default else " (0 = batal)"
+        isi = input(f"Nomor gedung{petunjuk}: ").strip()
+        if not isi and default:
+            return default
+        if isi == "0":
+            return None
+        if isi.isdecimal() and 1 <= int(isi) <= len(graf.names):
+            return graf.names[int(isi) - 1]
+        print("Pilihan tidak valid.")
+
+
+def bandingkan(graf, awal, tujuan):
+    baris = [f"Titik awal: {awal}", f"Tujuan    : {tujuan}"]
+    _, urutan_bfs = graf.bfs(awal, tujuan)
+    for label, cari, urutan in (("BFS", lambda: graf.bfs(awal, tujuan)[0], urutan_bfs),
+                                ("DFS", lambda: graf.rute_dfs(awal, tujuan), graf.dfs(awal))):
+        mulai = time.perf_counter()
+        for _ in range(1000):
+            rute = cari()
+        rata = (time.perf_counter() - mulai) / 1000 * 1e6
+        baris += ["", f"--- {label} ---",
+                  "Urutan kunjungan: " + " -> ".join(urutan),
+                  "Rute            : " + " -> ".join(rute),
+                  f"Jumlah jalur    : {len(rute) - 1} | Jarak: {graf.jarak(rute)} m",
+                  f"Waktu cari rute : {rata:.2f} us (rata-rata 1000 kali)"]
+    return "\n".join(baris)
+
+
+def antar(paket, resi, antrean, log):
+    paket["status"] = "Terkirim"
+    antrean.remove(resi)
+    log.append(f"{resi} terkirim ke {paket['gedung_tujuan']}")
+
+
+def lacak(tabel, graf, antrean, log):
     resi = input("Nomor resi: ").strip().upper()
     paket = tabel.search(resi)
     if paket is None:
@@ -12,16 +53,13 @@ def lacak(tabel, graf, log):
     print(f"Indeks bucket {tabel._hash(resi)} | {paket['pengirim']} -> {paket['penerima']} | "
           f"{paket['berat_kg']} kg | {paket['status']}\nTujuan: {paket['gedung_tujuan']}")
     if paket["status"] in ("Terkirim", "Dibatalkan"):
-        if input("Paket sudah selesai. Hapus dari sistem? (y/n): ").lower() == "y":
-            tabel.delete(resi)
-            log.append(f"{resi} dihapus")
+        print("Paket sudah selesai, tidak perlu diantar.")
         return
     rute, _ = graf.bfs("Pos Utama", paket["gedung_tujuan"])
-    print("Rute:", " -> ".join(rute), f"({len(rute) - 2} transit, {graf.jarak(rute)} m)")
-    if input("Sudah diantar? (y/n): ").lower() == "y":
-        tabel.delete(resi)
-        log.append(f"{resi} terkirim ke {paket['gedung_tujuan']}")
-        print("Paket dihapus dari Hash Table.")
+    print("Rute:", " -> ".join(rute), f"({max(len(rute) - 2, 0)} transit, {graf.jarak(rute)} m)")
+    if input("Sudah diantar? (y/n): ").strip().lower() == "y":
+        antar(paket, resi, antrean, log)
+        print("Status diubah menjadi Terkirim.")
 
 
 def tambah(tabel, graf, antrean, urutan, log):
@@ -30,9 +68,8 @@ def tambah(tabel, graf, antrean, urutan, log):
         print("Resi kosong atau sudah dipakai.")
         return
     pengirim, penerima = input("Pengirim: "), input("Penerima: ")
-    tujuan = input("Gedung tujuan: ").strip()
-    if graf.index.search(tujuan) is None:
-        print("Gedung tidak ada di peta.")
+    tujuan = pilih_gedung(graf, "Gedung tujuan:")
+    if tujuan is None:
         return
     try:
         berat = float(input("Berat (kg): "))
@@ -51,11 +88,10 @@ def proses_antrean(tabel, graf, antrean, log):
     while antrean.size:
         resi = antrean.dequeue()
         paket = tabel.search(resi)
-        if paket is None:                        # sudah dihapus lewat menu lain
+        if paket is None or paket["status"] in ("Terkirim", "Dibatalkan"):
             continue
         rute, _ = graf.bfs("Pos Utama", paket["gedung_tujuan"])
-        paket["status"] = "Terkirim"
-        log.append(f"{resi} terkirim ke {paket['gedung_tujuan']}")
+        antar(paket, resi, antrean, log)
         print(f"{resi}: {' -> '.join(rute)}\nSisa antrean: {antrean.size}")
         return
     print("Antrean kosong.")
@@ -75,12 +111,13 @@ def main():
         print("5. Bandingkan BFS & DFS\n6. Uji performa resizing\n7. Lihat log\n0. Keluar")
         pilih = input("Pilih: ").strip()
         if pilih == "1":
-            lacak(tabel, graf, log)
+            lacak(tabel, graf, antrean, log)
         elif pilih == "2":
             tambah(tabel, graf, antrean, urutan, log)
         elif pilih == "3":
             resi = input("Nomor resi: ").strip().upper()
             if tabel.delete(resi):
+                antrean.remove(resi)
                 log.append(f"{resi} dihapus")
                 print("Terhapus.")
             else:
@@ -88,14 +125,10 @@ def main():
         elif pilih == "4":
             proses_antrean(tabel, graf, antrean, log)
         elif pilih == "5":
-            tujuan = input("Gedung tujuan: ").strip()
-            if graf.index.search(tujuan) is None:
-                print("Gedung tidak ada di peta.")
-                continue
-            rute, urutan = graf.bfs("Pos Utama", tujuan)
-            print("\nBFS urutan kunjungan:", " -> ".join(urutan))
-            print("BFS rute:", " -> ".join(rute))
-            print("\nDFS urutan kunjungan:", " -> ".join(graf.dfs("Pos Utama")))
+            awal = pilih_gedung(graf, "Titik awal:", "Pos Utama")
+            tujuan = awal and pilih_gedung(graf, "Gedung tujuan:")
+            if tujuan:
+                print("\n" + bandingkan(graf, awal, tujuan))
         elif pilih == "6":
             uji_performa()
         elif pilih == "7":

@@ -1,4 +1,3 @@
-"""Membaca dataset dari folder data/."""
 import csv
 from pathlib import Path
 
@@ -27,6 +26,7 @@ def muat_graf():
 
 
 def muat_paket():
+    """Memakai data terkini bila sudah ada, jika belum memakai dataset asli."""
     tabel, antrean, urutan = HashTable(), Queue(), LinkedList()
     for r in baca_csv(TERKINI if (DATA / TERKINI).exists() else ASLI):
         resi = r.pop("nomor_resi")
@@ -39,6 +39,7 @@ def muat_paket():
 
 
 def simpan_paket(tabel, urutan):
+    """Menulis isi Hash Table ke CSV sesuai urutan awal."""
     tertulis = HashTable()
     with open(DATA / TERKINI, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=KOLOM)
