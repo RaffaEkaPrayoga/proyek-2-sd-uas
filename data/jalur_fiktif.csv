@@ -1,0 +1,33 @@
+gedung_asal,gedung_tujuan,jarak_meter
+Pos Utama,Gedung Rektorat Garuda,220
+Pos Utama,Perpustakaan Cakrawala,310
+Pos Utama,Student Center,280
+Gedung Rektorat Garuda,Perpustakaan Cakrawala,150
+Gedung Rektorat Garuda,Aula Merdeka,200
+Gedung Rektorat Garuda,Gedung Pascasarjana Bhakti,340
+Perpustakaan Cakrawala,Gedung Teknik Komputasi,260
+Perpustakaan Cakrawala,Laboratorium Terpadu,230
+Gedung Teknik Komputasi,Gedung Sains Terapan,140
+Gedung Teknik Komputasi,Laboratorium Terpadu,120
+Gedung Sains Terapan,Gedung Pertanian Lestari,420
+Gedung Sains Terapan,Laboratorium Terpadu,180
+Gedung Ekonomi Samudra,Gedung Hukum Keadilan,130
+Gedung Ekonomi Samudra,Aula Merdeka,250
+Gedung Hukum Keadilan,Gedung Pendidikan Pelita,170
+Gedung Pendidikan Pelita,Gedung Psikologi Harmoni,160
+Gedung Psikologi Harmoni,Gedung Kesehatan Sehati,240
+Gedung Kesehatan Sehati,Klinik Kampus,110
+Gedung Pertanian Lestari,Asrama Melati,390
+Aula Merdeka,Masjid Al-Hikmah,190
+Masjid Al-Hikmah,Student Center,210
+Student Center,Kantin Sentral,90
+Kantin Sentral,Gedung Ekonomi Samudra,270
+Kantin Sentral,GOR Rajawali,330
+Gedung Pascasarjana Bhakti,Gedung Pendidikan Pelita,360
+Asrama Melati,GOR Rajawali,200
+GOR Rajawali,Student Center,300
+Klinik Kampus,Asrama Melati,260
+Masjid Al-Hikmah,Gedung Hukum Keadilan,290
+Aula Merdeka,Gedung Pascasarjana Bhakti,180
+Gedung Pertanian Lestari,Laboratorium Terpadu,370
+Klinik Kampus,Gedung Psikologi Harmoni,220

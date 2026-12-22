@@ -1,0 +1,1000 @@
+nomor_resi,pengirim,penerima,gedung_tujuan,berat_kg,status
+KRM-2026-7430,Eka Ramadhan,Fajar Lubis,GOR Rajawali,9.83,Dalam Pengiriman
+KRM-2026-6190,Citra Ramadhan,Dimas Maulana,Gedung Kesehatan Sehati,2.3,Terkirim
+KRM-2026-1573,Ahmad Hasibuan,Yuni Putri,Gedung Rektorat Garuda,12.12,Dalam Antrean
+KRM-2026-2903,Dewi Putri,Dimas Nasution,Student Center,2.79,Dalam Antrean
+KRM-2026-1052,Indra Ramadhan,Maya Lubis,Gedung Psikologi Harmoni,3.48,Menunggu
+KRM-2026-2792,Rizki Hasibuan,Khairul Ramadhan,Asrama Melati,3.8,Menunggu
+KRM-2026-1788,Fajar Nasution,Nadia Nasution,Perpustakaan Cakrawala,8.73,Dalam Pengiriman
+KRM-2026-4644,Rahmat Pratama,Eka Kurniawan,Aula Merdeka,2.34,Menunggu
+KRM-2026-1646,Siti Harahap,Citra Putri,Kantin Sentral,6.61,Dalam Antrean
+KRM-2026-8835,Eka Nasution,Yuni Lubis,Student Center,6.56,Dalam Antrean
+KRM-2026-4171,Maya Pratama,Indra Anggraini,Klinik Kampus,2.59,Terkirim
+KRM-2026-3599,Yuni Anggraini,Lestari Pratama,Student Center,12.61,Dalam Pengiriman
+KRM-2026-8451,Khairul Anggraini,Citra Putri,Laboratorium Terpadu,7.35,Menunggu
+KRM-2026-5204,Rani Hidayat,Joko Nasution,Klinik Kampus,1.97,Dalam Antrean
+KRM-2026-4407,Maya Putri,Putra Saputra,Kantin Sentral,1.38,Dalam Antrean
+KRM-2026-2154,Fitri Hidayat,Fitri Ramadhan,Asrama Melati,6.59,Menunggu
+KRM-2026-9595,Fitri Putri,Budi Wulandari,Gedung Psikologi Harmoni,0.97,Menunggu
+KRM-2026-8736,Intan Anggraini,Yuni Maulana,Asrama Melati,6.46,Dalam Pengiriman
+KRM-2026-1130,Rizki Siregar,Joko Lubis,Masjid Al-Hikmah,7.87,Dalam Pengiriman
+KRM-2026-9271,Nadia Pratama,Zahra Nasution,Gedung Ekonomi Samudra,4.17,Dalam Antrean
+KRM-2026-1792,Ahmad Hasibuan,Indra Siregar,GOR Rajawali,11.64,Terkirim
+KRM-2026-2352,Lestari Harahap,Rahmat Putri,Laboratorium Terpadu,4.8,Dalam Antrean
+KRM-2026-6255,Rani Nasution,Citra Maulana,Perpustakaan Cakrawala,7.92,Menunggu
+KRM-2026-2817,Taufik Hasibuan,Wahyu Lubis,Gedung Psikologi Harmoni,6.23,Menunggu
+KRM-2026-4201,Khairul Hasibuan,Eka Hidayat,Perpustakaan Cakrawala,3.74,Dalam Antrean
+KRM-2026-8431,Citra Wulandari,Joko Sari,Perpustakaan Cakrawala,3.37,Menunggu
+KRM-2026-6250,Citra Sari,Khairul Anggraini,GOR Rajawali,1.77,Menunggu
+KRM-2026-6066,Nadia Sari,Maya Wulandari,Gedung Sains Terapan,1.76,Menunggu
+KRM-2026-8459,Joko Lubis,Khairul Siregar,Asrama Melati,6.01,Dibatalkan
+KRM-2026-5373,Fajar Pratama,Maya Maulana,Masjid Al-Hikmah,8.59,Dalam Antrean
+KRM-2026-5613,Intan Sari,Yuni Putri,Gedung Pertanian Lestari,1.92,Dibatalkan
+KRM-2026-7435,Taufik Lubis,Dewi Hasibuan,Gedung Psikologi Harmoni,7.16,Menunggu
+KRM-2026-1649,Hana Lubis,Dimas Fauzi,Klinik Kampus,2.89,Menunggu
+KRM-2026-1303,Rizki Lubis,Salsabila Nasution,Perpustakaan Cakrawala,12.27,Menunggu
+KRM-2026-6050,Rahmat Lubis,Taufik Fauzi,Gedung Rektorat Garuda,3.1,Menunggu
+KRM-2026-9103,Intan Maulana,Hana Kurniawan,Gedung Pertanian Lestari,4.06,Dibatalkan
+KRM-2026-6107,Fitri Hidayat,Dimas Maulana,Gedung Teknik Komputasi,4.56,Dalam Antrean
+KRM-2026-7211,Fajar Harahap,Citra Hidayat,Gedung Pertanian Lestari,5.91,Dalam Pengiriman
+KRM-2026-4736,Budi Fauzi,Khairul Ramadhan,Gedung Pascasarjana Bhakti,3.56,Menunggu
+KRM-2026-3177,Yuni Putri,Gilang Wulandari,Masjid Al-Hikmah,0.9,Dalam Antrean
+KRM-2026-6903,Yuni Kurniawan,Rahmat Lubis,Aula Merdeka,9.79,Dalam Pengiriman
+KRM-2026-4315,Fajar Harahap,Salsabila Pratama,Kantin Sentral,1.96,Menunggu
+KRM-2026-6139,Ahmad Kurniawan,Yuni Putri,Gedung Pertanian Lestari,5.39,Dalam Antrean
+KRM-2026-9451,Siti Wulandari,Ahmad Hasibuan,Aula Merdeka,6.42,Menunggu
+KRM-2026-7319,Ahmad Wulandari,Khairul Saputra,Gedung Pertanian Lestari,12.51,Menunggu
+KRM-2026-8743,Taufik Putri,Dimas Pratama,Gedung Pertanian Lestari,3.86,Menunggu
+KRM-2026-4567,Aisyah Hidayat,Maya Putri,Gedung Teknik Komputasi,7.29,Menunggu
+KRM-2026-8889,Fitri Ramadhan,Nadia Fauzi,Gedung Kesehatan Sehati,10.62,Dibatalkan
+KRM-2026-4840,Wahyu Ramadhan,Rahmat Nasution,Masjid Al-Hikmah,3.48,Dalam Antrean
+KRM-2026-9908,Yuni Saputra,Dimas Harahap,Laboratorium Terpadu,4.41,Dalam Antrean
+KRM-2026-1407,Yuni Saputra,Maya Putri,Gedung Pascasarjana Bhakti,0.97,Dalam Antrean
+KRM-2026-3908,Yuni Hasibuan,Putra Saputra,Klinik Kampus,0.87,Dalam Pengiriman
+KRM-2026-3314,Salsabila Lubis,Lestari Lubis,Gedung Teknik Komputasi,7.4,Dalam Pengiriman
+KRM-2026-1735,Hana Sari,Eka Sari,Gedung Ekonomi Samudra,2.04,Menunggu
+KRM-2026-7997,Citra Harahap,Dewi Kurniawan,Gedung Sains Terapan,8.23,Menunggu
+KRM-2026-1474,Lestari Hasibuan,Indra Fauzi,Gedung Sains Terapan,5.78,Dalam Pengiriman
+KRM-2026-6786,Aisyah Ramadhan,Budi Ramadhan,Masjid Al-Hikmah,7.12,Menunggu
+KRM-2026-7738,Intan Lubis,Wahyu Hidayat,Laboratorium Terpadu,2.69,Dibatalkan
+KRM-2026-2572,Nadia Siregar,Khairul Anggraini,Asrama Melati,4.75,Dalam Antrean
+KRM-2026-1955,Aisyah Kurniawan,Hana Maulana,Gedung Pascasarjana Bhakti,9.12,Menunggu
+KRM-2026-4491,Dimas Putri,Lestari Lubis,Aula Merdeka,9.75,Dalam Pengiriman
+KRM-2026-6878,Siti Harahap,Zahra Kurniawan,Gedung Rektorat Garuda,3.95,Dibatalkan
+KRM-2026-9946,Siti Ramadhan,Rahmat Hasibuan,Gedung Pendidikan Pelita,4.31,Menunggu
+KRM-2026-1909,Aisyah Maulana,Budi Hasibuan,Laboratorium Terpadu,0.88,Dalam Antrean
+KRM-2026-6440,Budi Pratama,Gilang Sari,Aula Merdeka,1.53,Dalam Pengiriman
+KRM-2026-5068,Siti Pratama,Dewi Sari,Aula Merdeka,11.03,Menunggu
+KRM-2026-5946,Indra Putri,Siti Hidayat,Aula Merdeka,3.16,Dalam Pengiriman
+KRM-2026-8094,Hana Sari,Fajar Hidayat,Gedung Pendidikan Pelita,3.01,Dalam Antrean
+KRM-2026-6292,Citra Anggraini,Budi Siregar,GOR Rajawali,11.43,Terkirim
+KRM-2026-4444,Siti Anggraini,Maya Ramadhan,Gedung Hukum Keadilan,1.46,Dalam Antrean
+KRM-2026-5547,Zahra Siregar,Salsabila Lubis,Student Center,5.67,Menunggu
+KRM-2026-5632,Aisyah Saputra,Citra Fauzi,Laboratorium Terpadu,3.31,Dalam Antrean
+KRM-2026-5735,Zahra Pratama,Lestari Maulana,Gedung Sains Terapan,5.2,Menunggu
+KRM-2026-8373,Intan Lubis,Ahmad Kurniawan,Gedung Sains Terapan,3.64,Menunggu
+KRM-2026-5991,Khairul Saputra,Rizki Fauzi,Gedung Pascasarjana Bhakti,2.03,Terkirim
+KRM-2026-9002,Citra Anggraini,Maya Hidayat,GOR Rajawali,6.58,Menunggu
+KRM-2026-5555,Ahmad Hasibuan,Yuni Ramadhan,Gedung Sains Terapan,9.27,Menunggu
+KRM-2026-3668,Wahyu Maulana,Gilang Kurniawan,GOR Rajawali,0.77,Menunggu
+KRM-2026-2872,Eka Hidayat,Fitri Nasution,Aula Merdeka,10.4,Menunggu
+KRM-2026-7069,Dewi Kurniawan,Siti Sari,Klinik Kampus,13.19,Dalam Pengiriman
+KRM-2026-2546,Khairul Hasibuan,Maya Kurniawan,Gedung Pascasarjana Bhakti,3.91,Menunggu
+KRM-2026-7226,Lestari Hasibuan,Budi Fauzi,Aula Merdeka,3.68,Dalam Antrean
+KRM-2026-6658,Fajar Pratama,Gilang Nasution,Gedung Hukum Keadilan,9.37,Dalam Pengiriman
+KRM-2026-4237,Taufik Wulandari,Hana Siregar,Gedung Sains Terapan,3.46,Menunggu
+KRM-2026-3675,Intan Fauzi,Lestari Maulana,Asrama Melati,2.85,Terkirim
+KRM-2026-8895,Intan Wulandari,Dimas Pratama,Gedung Sains Terapan,0.75,Dalam Antrean
+KRM-2026-5508,Indra Kurniawan,Zahra Anggraini,Masjid Al-Hikmah,6.92,Menunggu
+KRM-2026-4580,Aisyah Hasibuan,Yuni Saputra,GOR Rajawali,5.95,Dalam Antrean
+KRM-2026-9497,Indra Ramadhan,Zahra Maulana,GOR Rajawali,0.55,Dalam Antrean
+KRM-2026-1387,Taufik Maulana,Putra Putri,Gedung Psikologi Harmoni,5.54,Menunggu
+KRM-2026-5996,Nadia Hasibuan,Intan Hidayat,Gedung Teknik Komputasi,4.42,Dibatalkan
+KRM-2026-8158,Fajar Ramadhan,Eka Nasution,Gedung Ekonomi Samudra,10.08,Dalam Antrean
+KRM-2026-3773,Taufik Sari,Gilang Siregar,Student Center,7.18,Dibatalkan
+KRM-2026-5440,Citra Nasution,Khairul Nasution,Student Center,3.27,Terkirim
+KRM-2026-3653,Lestari Pratama,Putra Sari,Perpustakaan Cakrawala,3.97,Menunggu
+KRM-2026-8256,Nadia Hasibuan,Intan Lubis,Asrama Melati,2.55,Dibatalkan
+KRM-2026-6804,Taufik Ramadhan,Fitri Pratama,Gedung Rektorat Garuda,10.08,Terkirim
+KRM-2026-6842,Fajar Siregar,Rizki Wulandari,Kantin Sentral,5.19,Dalam Antrean
+KRM-2026-2259,Khairul Sari,Putra Lubis,Gedung Pascasarjana Bhakti,6.9,Terkirim
+KRM-2026-2007,Eka Siregar,Rahmat Kurniawan,Gedung Teknik Komputasi,1.42,Menunggu
+KRM-2026-5570,Ahmad Kurniawan,Yuni Hidayat,Gedung Teknik Komputasi,4.61,Dibatalkan
+KRM-2026-2452,Hana Putri,Budi Sari,Kantin Sentral,1.26,Menunggu
+KRM-2026-8110,Fajar Kurniawan,Intan Pratama,Aula Merdeka,8.77,Dalam Pengiriman
+KRM-2026-7014,Khairul Saputra,Budi Siregar,Laboratorium Terpadu,1.33,Dalam Antrean
+KRM-2026-1953,Ahmad Kurniawan,Gilang Wulandari,Laboratorium Terpadu,6.57,Dalam Antrean
+KRM-2026-7619,Fitri Maulana,Maya Hidayat,Student Center,10.44,Dibatalkan
+KRM-2026-5768,Rizki Sari,Dimas Siregar,Perpustakaan Cakrawala,2.79,Menunggu
+KRM-2026-4147,Putra Anggraini,Rizki Harahap,Klinik Kampus,8.88,Menunggu
+KRM-2026-3016,Lestari Kurniawan,Khairul Harahap,Masjid Al-Hikmah,7.72,Terkirim
+KRM-2026-4891,Nadia Kurniawan,Fajar Hasibuan,Gedung Sains Terapan,6.41,Menunggu
+KRM-2026-1198,Hana Anggraini,Hana Hidayat,Asrama Melati,5.06,Dalam Pengiriman
+KRM-2026-6987,Joko Wulandari,Zahra Hasibuan,Klinik Kampus,0.48,Dalam Pengiriman
+KRM-2026-4722,Siti Anggraini,Eka Saputra,Gedung Ekonomi Samudra,1.47,Menunggu
+KRM-2026-7863,Intan Kurniawan,Ahmad Lubis,Kantin Sentral,8.94,Dalam Pengiriman
+KRM-2026-9027,Budi Lubis,Dewi Fauzi,Asrama Melati,8.82,Menunggu
+KRM-2026-7409,Taufik Hasibuan,Ahmad Fauzi,Gedung Pertanian Lestari,2.84,Menunggu
+KRM-2026-1819,Putra Hasibuan,Budi Sari,Gedung Sains Terapan,3.47,Menunggu
+KRM-2026-4509,Siti Wulandari,Yuni Nasution,Masjid Al-Hikmah,6.14,Menunggu
+KRM-2026-4939,Dimas Hasibuan,Putra Hidayat,Gedung Psikologi Harmoni,4.19,Menunggu
+KRM-2026-6769,Rizki Siregar,Hana Anggraini,Perpustakaan Cakrawala,11.01,Menunggu
+KRM-2026-8353,Salsabila Fauzi,Joko Harahap,Gedung Kesehatan Sehati,10.07,Dalam Antrean
+KRM-2026-7794,Putra Ramadhan,Putra Siregar,GOR Rajawali,7.0,Menunggu
+KRM-2026-2290,Indra Maulana,Fitri Fauzi,Gedung Psikologi Harmoni,12.19,Dalam Pengiriman
+KRM-2026-9485,Rani Hidayat,Budi Fauzi,Asrama Melati,1.91,Dalam Antrean
+KRM-2026-5951,Fitri Hasibuan,Taufik Pratama,Gedung Sains Terapan,6.09,Terkirim
+KRM-2026-6805,Rahmat Hidayat,Taufik Putri,Gedung Pertanian Lestari,2.51,Menunggu
+KRM-2026-7268,Gilang Kurniawan,Rizki Maulana,Gedung Pendidikan Pelita,3.77,Dalam Antrean
+KRM-2026-3646,Eka Siregar,Zahra Siregar,Gedung Pendidikan Pelita,11.07,Dalam Antrean
+KRM-2026-8075,Hana Pratama,Taufik Ramadhan,Klinik Kampus,2.2,Menunggu
+KRM-2026-9228,Aisyah Maulana,Dimas Sari,GOR Rajawali,4.9,Menunggu
+KRM-2026-1934,Rani Putri,Hana Maulana,Masjid Al-Hikmah,11.03,Terkirim
+KRM-2026-4530,Zahra Ramadhan,Rani Harahap,Gedung Pertanian Lestari,10.01,Menunggu
+KRM-2026-6719,Dimas Kurniawan,Salsabila Siregar,Gedung Pendidikan Pelita,8.72,Dalam Antrean
+KRM-2026-9505,Rizki Harahap,Ahmad Harahap,Gedung Kesehatan Sehati,6.27,Menunggu
+KRM-2026-2596,Gilang Siregar,Fajar Lubis,Gedung Ekonomi Samudra,9.68,Menunggu
+KRM-2026-1022,Indra Pratama,Joko Anggraini,Gedung Psikologi Harmoni,9.91,Menunggu
+KRM-2026-1299,Dewi Anggraini,Taufik Saputra,Student Center,1.9,Menunggu
+KRM-2026-7441,Salsabila Kurniawan,Wahyu Fauzi,Asrama Melati,4.73,Dalam Antrean
+KRM-2026-6603,Rani Lubis,Rani Kurniawan,Gedung Pertanian Lestari,2.2,Dalam Antrean
+KRM-2026-3246,Aisyah Kurniawan,Intan Lubis,Gedung Pascasarjana Bhakti,1.94,Dalam Pengiriman
+KRM-2026-4299,Joko Putri,Yuni Harahap,Gedung Hukum Keadilan,12.29,Menunggu
+KRM-2026-8078,Indra Saputra,Rahmat Ramadhan,Klinik Kampus,4.49,Dalam Antrean
+KRM-2026-9155,Gilang Ramadhan,Citra Siregar,GOR Rajawali,5.6,Dalam Pengiriman
+KRM-2026-5659,Rahmat Harahap,Nadia Hidayat,Perpustakaan Cakrawala,5.64,Dalam Pengiriman
+KRM-2026-6496,Citra Hidayat,Dewi Siregar,Gedung Ekonomi Samudra,10.72,Dalam Pengiriman
+KRM-2026-8453,Budi Kurniawan,Intan Pratama,Gedung Rektorat Garuda,1.76,Dalam Antrean
+KRM-2026-7804,Eka Fauzi,Dimas Hasibuan,Gedung Kesehatan Sehati,9.57,Dalam Antrean
+KRM-2026-9689,Rani Pratama,Intan Saputra,Masjid Al-Hikmah,8.65,Dalam Pengiriman
+KRM-2026-7326,Salsabila Sari,Siti Saputra,Gedung Pascasarjana Bhakti,1.83,Menunggu
+KRM-2026-6860,Lestari Saputra,Taufik Fauzi,GOR Rajawali,4.69,Menunggu
+KRM-2026-5747,Rizki Ramadhan,Rizki Wulandari,Laboratorium Terpadu,10.17,Dalam Antrean
+KRM-2026-4674,Wahyu Ramadhan,Dewi Ramadhan,GOR Rajawali,4.39,Menunggu
+KRM-2026-8581,Indra Sari,Nadia Putri,Gedung Teknik Komputasi,7.84,Dibatalkan
+KRM-2026-7166,Salsabila Wulandari,Rahmat Nasution,Gedung Sains Terapan,4.56,Dalam Pengiriman
+KRM-2026-9150,Khairul Siregar,Ahmad Siregar,Gedung Pendidikan Pelita,8.39,Menunggu
+KRM-2026-4133,Hana Saputra,Joko Harahap,Gedung Teknik Komputasi,2.99,Menunggu
+KRM-2026-8389,Salsabila Putri,Rizki Putri,Gedung Rektorat Garuda,3.9,Dalam Pengiriman
+KRM-2026-3253,Ahmad Kurniawan,Ahmad Harahap,Gedung Pendidikan Pelita,8.02,Menunggu
+KRM-2026-8374,Dewi Hasibuan,Salsabila Nasution,Asrama Melati,5.25,Menunggu
+KRM-2026-8666,Siti Wulandari,Nadia Putri,Gedung Pendidikan Pelita,13.27,Dalam Antrean
+KRM-2026-4829,Indra Siregar,Budi Pratama,Perpustakaan Cakrawala,6.33,Dibatalkan
+KRM-2026-5564,Citra Pratama,Budi Pratama,Masjid Al-Hikmah,10.85,Dalam Antrean
+KRM-2026-9584,Budi Hasibuan,Yuni Siregar,Gedung Ekonomi Samudra,7.4,Dalam Antrean
+KRM-2026-8844,Aisyah Anggraini,Citra Putri,Gedung Hukum Keadilan,6.07,Menunggu
+KRM-2026-2972,Fajar Putri,Salsabila Pratama,Gedung Sains Terapan,9.1,Menunggu
+KRM-2026-6700,Budi Pratama,Gilang Fauzi,Gedung Teknik Komputasi,4.1,Dalam Pengiriman
+KRM-2026-6211,Taufik Hidayat,Zahra Harahap,GOR Rajawali,0.89,Dalam Pengiriman
+KRM-2026-6694,Intan Kurniawan,Yuni Siregar,Masjid Al-Hikmah,6.27,Menunggu
+KRM-2026-3742,Hana Hidayat,Khairul Maulana,Perpustakaan Cakrawala,7.24,Menunggu
+KRM-2026-1384,Nadia Pratama,Lestari Siregar,Gedung Ekonomi Samudra,3.34,Menunggu
+KRM-2026-7295,Nadia Kurniawan,Zahra Ramadhan,Gedung Rektorat Garuda,9.16,Menunggu
+KRM-2026-3460,Eka Putri,Ahmad Kurniawan,Gedung Rektorat Garuda,5.84,Menunggu
+KRM-2026-1751,Fitri Lubis,Ahmad Pratama,Gedung Ekonomi Samudra,1.42,Dibatalkan
+KRM-2026-2292,Dewi Fauzi,Salsabila Siregar,Gedung Pertanian Lestari,5.36,Dalam Antrean
+KRM-2026-9242,Nadia Saputra,Rizki Fauzi,Kantin Sentral,7.75,Dalam Pengiriman
+KRM-2026-4551,Putra Wulandari,Intan Putri,Aula Merdeka,6.73,Menunggu
+KRM-2026-5263,Lestari Ramadhan,Eka Siregar,Student Center,4.87,Menunggu
+KRM-2026-1560,Aisyah Nasution,Intan Nasution,Gedung Teknik Komputasi,3.23,Dalam Antrean
+KRM-2026-6476,Eka Nasution,Salsabila Wulandari,Gedung Kesehatan Sehati,9.94,Menunggu
+KRM-2026-9864,Citra Kurniawan,Rani Ramadhan,Klinik Kampus,6.2,Menunggu
+KRM-2026-5911,Hana Lubis,Yuni Kurniawan,Kantin Sentral,8.14,Dalam Pengiriman
+KRM-2026-9888,Taufik Harahap,Citra Hasibuan,Gedung Rektorat Garuda,10.61,Menunggu
+KRM-2026-8624,Ahmad Hidayat,Eka Fauzi,Gedung Teknik Komputasi,0.71,Dalam Pengiriman
+KRM-2026-7379,Aisyah Kurniawan,Dimas Nasution,Gedung Kesehatan Sehati,2.88,Dalam Antrean
+KRM-2026-7153,Putra Anggraini,Nadia Hidayat,Gedung Pendidikan Pelita,4.7,Menunggu
+KRM-2026-5943,Putra Anggraini,Maya Saputra,Gedung Pendidikan Pelita,12.43,Menunggu
+KRM-2026-7957,Gilang Kurniawan,Rani Siregar,Gedung Rektorat Garuda,2.59,Dalam Pengiriman
+KRM-2026-6891,Putra Wulandari,Fajar Maulana,Gedung Pertanian Lestari,3.06,Dalam Pengiriman
+KRM-2026-7488,Citra Nasution,Lestari Anggraini,Gedung Sains Terapan,9.18,Menunggu
+KRM-2026-7251,Taufik Pratama,Dewi Hasibuan,Asrama Melati,4.44,Dalam Antrean
+KRM-2026-1864,Lestari Wulandari,Khairul Hasibuan,Gedung Sains Terapan,4.47,Menunggu
+KRM-2026-6947,Hana Lubis,Intan Siregar,Klinik Kampus,1.98,Menunggu
+KRM-2026-5533,Fajar Pratama,Joko Saputra,Gedung Pendidikan Pelita,14.28,Dalam Antrean
+KRM-2026-3867,Rani Ramadhan,Lestari Siregar,Gedung Hukum Keadilan,1.58,Menunggu
+KRM-2026-3979,Gilang Ramadhan,Joko Wulandari,Student Center,5.22,Dalam Antrean
+KRM-2026-3136,Rani Kurniawan,Khairul Hasibuan,Kantin Sentral,2.3,Menunggu
+KRM-2026-9275,Siti Siregar,Citra Anggraini,Klinik Kampus,6.97,Menunggu
+KRM-2026-8035,Rahmat Hasibuan,Budi Pratama,Asrama Melati,2.37,Menunggu
+KRM-2026-2866,Khairul Harahap,Putra Nasution,Gedung Pendidikan Pelita,4.85,Dalam Pengiriman
+KRM-2026-5244,Hana Sari,Fajar Harahap,Perpustakaan Cakrawala,11.75,Menunggu
+KRM-2026-4526,Salsabila Wulandari,Siti Pratama,Gedung Sains Terapan,5.72,Dalam Antrean
+KRM-2026-9268,Zahra Fauzi,Joko Putri,Gedung Hukum Keadilan,5.61,Dalam Antrean
+KRM-2026-9350,Citra Lubis,Joko Maulana,Gedung Pertanian Lestari,1.83,Dalam Antrean
+KRM-2026-4505,Ahmad Hasibuan,Khairul Pratama,Gedung Sains Terapan,6.83,Dalam Pengiriman
+KRM-2026-8477,Gilang Pratama,Joko Saputra,Gedung Pascasarjana Bhakti,4.41,Menunggu
+KRM-2026-9776,Nadia Maulana,Maya Pratama,Gedung Pascasarjana Bhakti,7.13,Dibatalkan
+KRM-2026-9767,Rizki Putri,Ahmad Nasution,Masjid Al-Hikmah,10.71,Dibatalkan
+KRM-2026-8357,Dewi Harahap,Dewi Hidayat,Gedung Psikologi Harmoni,10.08,Menunggu
+KRM-2026-8230,Ahmad Fauzi,Nadia Kurniawan,Gedung Hukum Keadilan,2.05,Dalam Antrean
+KRM-2026-4948,Nadia Kurniawan,Khairul Wulandari,Gedung Rektorat Garuda,5.0,Menunggu
+KRM-2026-4418,Siti Fauzi,Dewi Ramadhan,GOR Rajawali,0.86,Dalam Pengiriman
+KRM-2026-9434,Budi Lubis,Nadia Hidayat,Kantin Sentral,1.45,Dibatalkan
+KRM-2026-9521,Yuni Nasution,Lestari Maulana,Student Center,9.39,Dalam Pengiriman
+KRM-2026-2048,Gilang Harahap,Gilang Putri,Gedung Pendidikan Pelita,8.08,Terkirim
+KRM-2026-4225,Nadia Fauzi,Taufik Hidayat,Laboratorium Terpadu,3.34,Dibatalkan
+KRM-2026-1445,Putra Fauzi,Dimas Anggraini,Klinik Kampus,2.92,Dalam Pengiriman
+KRM-2026-6861,Siti Siregar,Gilang Lubis,Klinik Kampus,6.38,Dibatalkan
+KRM-2026-8722,Budi Harahap,Siti Lubis,Klinik Kampus,10.69,Menunggu
+KRM-2026-5193,Rahmat Ramadhan,Salsabila Fauzi,Gedung Hukum Keadilan,4.11,Dalam Antrean
+KRM-2026-1785,Citra Kurniawan,Fajar Hidayat,Asrama Melati,7.83,Dibatalkan
+KRM-2026-9308,Dimas Putri,Joko Hasibuan,Perpustakaan Cakrawala,3.4,Dalam Antrean
+KRM-2026-9493,Wahyu Anggraini,Ahmad Putri,Gedung Ekonomi Samudra,3.44,Menunggu
+KRM-2026-1390,Dimas Harahap,Indra Lubis,Gedung Rektorat Garuda,5.91,Dalam Pengiriman
+KRM-2026-7029,Maya Anggraini,Fitri Kurniawan,Asrama Melati,1.99,Menunggu
+KRM-2026-3173,Rani Ramadhan,Dimas Ramadhan,Aula Merdeka,5.08,Menunggu
+KRM-2026-1957,Taufik Kurniawan,Dimas Saputra,Gedung Pertanian Lestari,7.51,Menunggu
+KRM-2026-3139,Fajar Harahap,Budi Siregar,Gedung Pascasarjana Bhakti,6.75,Dalam Antrean
+KRM-2026-1281,Budi Sari,Putra Ramadhan,Gedung Pertanian Lestari,9.69,Dalam Pengiriman
+KRM-2026-5906,Nadia Anggraini,Lestari Maulana,Masjid Al-Hikmah,1.3,Dalam Antrean
+KRM-2026-3340,Dewi Hidayat,Aisyah Anggraini,Gedung Pertanian Lestari,5.43,Menunggu
+KRM-2026-4251,Hana Hasibuan,Lestari Saputra,Gedung Psikologi Harmoni,12.71,Terkirim
+KRM-2026-3625,Putra Maulana,Dewi Anggraini,Kantin Sentral,9.1,Dibatalkan
+KRM-2026-7802,Dimas Ramadhan,Siti Putri,Gedung Teknik Komputasi,6.24,Dalam Pengiriman
+KRM-2026-5576,Gilang Fauzi,Budi Nasution,Perpustakaan Cakrawala,1.6,Dalam Pengiriman
+KRM-2026-1830,Putra Saputra,Eka Pratama,Masjid Al-Hikmah,9.99,Dalam Antrean
+KRM-2026-9987,Salsabila Nasution,Gilang Saputra,Student Center,10.45,Terkirim
+KRM-2026-7468,Rahmat Nasution,Indra Hasibuan,Perpustakaan Cakrawala,1.37,Dalam Antrean
+KRM-2026-8980,Rahmat Harahap,Aisyah Sari,Student Center,2.47,Menunggu
+KRM-2026-6880,Fitri Lubis,Ahmad Harahap,Gedung Rektorat Garuda,3.23,Dalam Antrean
+KRM-2026-3650,Nadia Hasibuan,Citra Siregar,Gedung Rektorat Garuda,9.8,Menunggu
+KRM-2026-6280,Rizki Ramadhan,Nadia Saputra,Gedung Ekonomi Samudra,2.13,Dalam Antrean
+KRM-2026-2804,Rizki Maulana,Wahyu Sari,Gedung Hukum Keadilan,7.53,Menunggu
+KRM-2026-6681,Putra Wulandari,Fitri Pratama,Gedung Teknik Komputasi,5.21,Menunggu
+KRM-2026-8731,Maya Pratama,Gilang Ramadhan,Gedung Psikologi Harmoni,10.5,Menunggu
+KRM-2026-2056,Citra Sari,Budi Putri,GOR Rajawali,2.02,Menunggu
+KRM-2026-3674,Joko Hasibuan,Taufik Harahap,Gedung Kesehatan Sehati,12.25,Dalam Antrean
+KRM-2026-4741,Rani Siregar,Dewi Siregar,Kantin Sentral,3.01,Menunggu
+KRM-2026-4335,Fitri Nasution,Khairul Kurniawan,Kantin Sentral,10.41,Menunggu
+KRM-2026-5755,Maya Lubis,Dewi Ramadhan,Gedung Rektorat Garuda,1.27,Menunggu
+KRM-2026-5793,Ahmad Kurniawan,Nadia Saputra,Gedung Pertanian Lestari,4.41,Dalam Antrean
+KRM-2026-3851,Aisyah Saputra,Salsabila Pratama,Gedung Teknik Komputasi,4.08,Menunggu
+KRM-2026-3799,Fajar Nasution,Joko Sari,Gedung Pendidikan Pelita,1.44,Dalam Antrean
+KRM-2026-1580,Eka Pratama,Taufik Ramadhan,Klinik Kampus,4.28,Dalam Antrean
+KRM-2026-7561,Hana Lubis,Rani Nasution,Laboratorium Terpadu,7.43,Dalam Antrean
+KRM-2026-4202,Hana Putri,Eka Putri,Gedung Rektorat Garuda,1.25,Menunggu
+KRM-2026-7439,Rizki Wulandari,Ahmad Wulandari,Gedung Pertanian Lestari,5.14,Dalam Antrean
+KRM-2026-1169,Wahyu Ramadhan,Gilang Fauzi,Asrama Melati,0.96,Menunggu
+KRM-2026-5964,Salsabila Kurniawan,Budi Maulana,Gedung Pendidikan Pelita,1.98,Menunggu
+KRM-2026-2215,Siti Maulana,Rahmat Wulandari,Klinik Kampus,6.7,Dalam Antrean
+KRM-2026-4793,Putra Pratama,Dimas Ramadhan,Gedung Pertanian Lestari,2.74,Menunggu
+KRM-2026-8658,Ahmad Putri,Khairul Ramadhan,Klinik Kampus,7.15,Menunggu
+KRM-2026-9886,Khairul Lubis,Ahmad Anggraini,Gedung Ekonomi Samudra,14.32,Dalam Antrean
+KRM-2026-2193,Zahra Anggraini,Joko Wulandari,Gedung Pendidikan Pelita,8.05,Menunggu
+KRM-2026-8586,Joko Sari,Salsabila Anggraini,Gedung Pendidikan Pelita,10.22,Dalam Antrean
+KRM-2026-5152,Khairul Fauzi,Hana Lubis,Asrama Melati,3.36,Dalam Pengiriman
+KRM-2026-8488,Dimas Maulana,Hana Putri,Gedung Sains Terapan,1.7,Menunggu
+KRM-2026-7103,Dimas Anggraini,Intan Nasution,Asrama Melati,1.66,Menunggu
+KRM-2026-6709,Rani Siregar,Rizki Wulandari,Laboratorium Terpadu,5.31,Menunggu
+KRM-2026-4227,Eka Wulandari,Dewi Lubis,Gedung Pertanian Lestari,11.17,Dalam Pengiriman
+KRM-2026-5448,Nadia Hasibuan,Rahmat Lubis,Gedung Pertanian Lestari,1.46,Dalam Antrean
+KRM-2026-7240,Dimas Nasution,Ahmad Hasibuan,Laboratorium Terpadu,4.46,Dalam Antrean
+KRM-2026-5358,Maya Kurniawan,Nadia Wulandari,Gedung Pendidikan Pelita,6.53,Menunggu
+KRM-2026-5502,Taufik Nasution,Salsabila Kurniawan,Asrama Melati,8.54,Terkirim
+KRM-2026-2247,Citra Hidayat,Dimas Saputra,Klinik Kampus,8.07,Dalam Antrean
+KRM-2026-7276,Maya Pratama,Dewi Fauzi,Gedung Kesehatan Sehati,5.51,Menunggu
+KRM-2026-7266,Eka Pratama,Ahmad Siregar,Aula Merdeka,3.51,Menunggu
+KRM-2026-2073,Fajar Pratama,Fajar Putri,Gedung Teknik Komputasi,2.51,Terkirim
+KRM-2026-3816,Nadia Hidayat,Taufik Hidayat,Gedung Pendidikan Pelita,8.24,Dalam Pengiriman
+KRM-2026-3013,Dewi Fauzi,Hana Putri,Kantin Sentral,11.44,Menunggu
+KRM-2026-4199,Joko Ramadhan,Dewi Maulana,Kantin Sentral,10.71,Dalam Antrean
+KRM-2026-5392,Hana Anggraini,Hana Lubis,Gedung Psikologi Harmoni,7.68,Dalam Antrean
+KRM-2026-4874,Putra Nasution,Aisyah Nasution,Gedung Pendidikan Pelita,1.8,Dalam Antrean
+KRM-2026-7476,Rani Pratama,Siti Hidayat,Student Center,3.47,Dalam Antrean
+KRM-2026-4776,Citra Putri,Fajar Maulana,Student Center,4.7,Dalam Pengiriman
+KRM-2026-6384,Putra Nasution,Eka Putri,Masjid Al-Hikmah,1.32,Menunggu
+KRM-2026-1194,Rani Nasution,Taufik Wulandari,Gedung Psikologi Harmoni,4.01,Dalam Antrean
+KRM-2026-7365,Citra Kurniawan,Taufik Wulandari,Gedung Teknik Komputasi,4.76,Dalam Antrean
+KRM-2026-5038,Aisyah Pratama,Khairul Pratama,Gedung Sains Terapan,3.13,Dalam Antrean
+KRM-2026-3934,Yuni Lubis,Aisyah Pratama,Masjid Al-Hikmah,6.89,Dalam Pengiriman
+KRM-2026-8473,Salsabila Pratama,Zahra Ramadhan,Gedung Psikologi Harmoni,5.63,Terkirim
+KRM-2026-4494,Lestari Lubis,Rahmat Harahap,Perpustakaan Cakrawala,8.19,Menunggu
+KRM-2026-2886,Khairul Fauzi,Ahmad Pratama,Gedung Ekonomi Samudra,1.05,Menunggu
+KRM-2026-1362,Lestari Siregar,Gilang Siregar,Kantin Sentral,4.72,Dalam Antrean
+KRM-2026-7005,Joko Sari,Hana Sari,Gedung Pascasarjana Bhakti,0.77,Menunggu
+KRM-2026-9314,Rizki Sari,Lestari Anggraini,Gedung Pascasarjana Bhakti,4.02,Dibatalkan
+KRM-2026-3453,Nadia Anggraini,Intan Hasibuan,Gedung Teknik Komputasi,0.49,Menunggu
+KRM-2026-3288,Gilang Harahap,Putra Anggraini,Klinik Kampus,10.3,Dalam Pengiriman
+KRM-2026-5145,Hana Maulana,Wahyu Kurniawan,Gedung Pertanian Lestari,5.66,Dalam Antrean
+KRM-2026-5672,Zahra Maulana,Dimas Nasution,Student Center,6.8,Menunggu
+KRM-2026-3334,Siti Anggraini,Dewi Pratama,Gedung Rektorat Garuda,5.32,Menunggu
+KRM-2026-2941,Khairul Hidayat,Zahra Pratama,Laboratorium Terpadu,0.55,Menunggu
+KRM-2026-8670,Khairul Ramadhan,Yuni Fauzi,Gedung Pertanian Lestari,4.57,Menunggu
+KRM-2026-6286,Zahra Fauzi,Indra Kurniawan,Aula Merdeka,1.94,Terkirim
+KRM-2026-7545,Yuni Maulana,Joko Wulandari,Perpustakaan Cakrawala,5.41,Dalam Antrean
+KRM-2026-5603,Budi Anggraini,Zahra Anggraini,Gedung Ekonomi Samudra,4.91,Dalam Antrean
+KRM-2026-9325,Yuni Fauzi,Siti Ramadhan,Klinik Kampus,1.34,Menunggu
+KRM-2026-7943,Ahmad Pratama,Aisyah Saputra,Gedung Pendidikan Pelita,9.84,Terkirim
+KRM-2026-7612,Siti Saputra,Rahmat Saputra,Gedung Hukum Keadilan,1.88,Menunggu
+KRM-2026-5864,Joko Wulandari,Budi Maulana,Aula Merdeka,10.69,Dibatalkan
+KRM-2026-2653,Ahmad Ramadhan,Hana Sari,Kantin Sentral,6.85,Dalam Antrean
+KRM-2026-2922,Citra Ramadhan,Indra Saputra,Gedung Kesehatan Sehati,4.33,Menunggu
+KRM-2026-4368,Budi Saputra,Citra Putri,Gedung Pascasarjana Bhakti,5.1,Dalam Antrean
+KRM-2026-6055,Indra Hidayat,Yuni Lubis,Gedung Ekonomi Samudra,9.46,Dalam Antrean
+KRM-2026-1687,Dewi Lubis,Indra Saputra,Gedung Pascasarjana Bhakti,5.41,Dalam Antrean
+KRM-2026-8748,Putra Harahap,Budi Sari,Gedung Ekonomi Samudra,11.0,Dibatalkan
+KRM-2026-7682,Wahyu Maulana,Aisyah Nasution,Gedung Psikologi Harmoni,7.27,Dalam Pengiriman
+KRM-2026-1814,Budi Siregar,Dimas Maulana,GOR Rajawali,4.21,Dalam Pengiriman
+KRM-2026-7101,Eka Hidayat,Joko Harahap,Gedung Teknik Komputasi,7.0,Terkirim
+KRM-2026-4928,Budi Hasibuan,Nadia Sari,GOR Rajawali,5.24,Dalam Antrean
+KRM-2026-1417,Budi Ramadhan,Intan Lubis,Gedung Pendidikan Pelita,3.06,Dalam Antrean
+KRM-2026-9111,Rizki Hidayat,Dimas Sari,Laboratorium Terpadu,9.03,Menunggu
+KRM-2026-2181,Indra Pratama,Khairul Sari,Laboratorium Terpadu,1.71,Dalam Pengiriman
+KRM-2026-7341,Rani Putri,Yuni Anggraini,GOR Rajawali,12.67,Dalam Antrean
+KRM-2026-4833,Nadia Sari,Rani Saputra,Gedung Hukum Keadilan,7.45,Dibatalkan
+KRM-2026-2062,Joko Putri,Dimas Hidayat,GOR Rajawali,5.38,Menunggu
+KRM-2026-5332,Siti Pratama,Rizki Sari,Laboratorium Terpadu,4.21,Dalam Antrean
+KRM-2026-1922,Taufik Maulana,Khairul Hasibuan,Gedung Pertanian Lestari,5.05,Menunggu
+KRM-2026-6238,Fitri Siregar,Citra Nasution,Perpustakaan Cakrawala,10.07,Dalam Antrean
+KRM-2026-9257,Rahmat Hidayat,Eka Hasibuan,Gedung Rektorat Garuda,0.53,Dalam Antrean
+KRM-2026-6901,Yuni Maulana,Rizki Lubis,Gedung Hukum Keadilan,4.14,Menunggu
+KRM-2026-1688,Yuni Siregar,Citra Hasibuan,Student Center,3.94,Dalam Antrean
+KRM-2026-9420,Gilang Hidayat,Joko Maulana,Gedung Pendidikan Pelita,2.4,Dalam Antrean
+KRM-2026-4703,Rani Lubis,Budi Ramadhan,GOR Rajawali,9.01,Dibatalkan
+KRM-2026-4501,Wahyu Ramadhan,Rahmat Siregar,Kantin Sentral,3.67,Menunggu
+KRM-2026-9668,Salsabila Pratama,Wahyu Harahap,Masjid Al-Hikmah,4.7,Menunggu
+KRM-2026-7031,Citra Nasution,Eka Hasibuan,Gedung Kesehatan Sehati,3.47,Menunggu
+KRM-2026-9414,Rani Lubis,Rizki Hidayat,Klinik Kampus,3.25,Menunggu
+KRM-2026-6703,Salsabila Sari,Fitri Hidayat,GOR Rajawali,1.83,Dalam Antrean
+KRM-2026-5580,Budi Hidayat,Aisyah Maulana,Gedung Pendidikan Pelita,2.05,Menunggu
+KRM-2026-8841,Fajar Hasibuan,Fajar Wulandari,Gedung Pendidikan Pelita,10.05,Dalam Antrean
+KRM-2026-2772,Putra Fauzi,Putra Harahap,Student Center,7.27,Dibatalkan
+KRM-2026-5967,Lestari Anggraini,Citra Fauzi,Asrama Melati,2.52,Dalam Antrean
+KRM-2026-4745,Zahra Kurniawan,Khairul Hidayat,Aula Merdeka,8.83,Menunggu
+KRM-2026-6822,Eka Siregar,Hana Ramadhan,Gedung Pertanian Lestari,13.47,Dalam Antrean
+KRM-2026-1379,Hana Wulandari,Zahra Kurniawan,Asrama Melati,4.88,Dalam Antrean
+KRM-2026-4913,Dewi Siregar,Rani Kurniawan,Masjid Al-Hikmah,6.33,Menunggu
+KRM-2026-3869,Lestari Wulandari,Yuni Hasibuan,Klinik Kampus,8.73,Dalam Antrean
+KRM-2026-7790,Indra Siregar,Dimas Ramadhan,Gedung Kesehatan Sehati,10.31,Menunggu
+KRM-2026-4623,Ahmad Sari,Maya Anggraini,Gedung Ekonomi Samudra,5.69,Dalam Antrean
+KRM-2026-6606,Lestari Fauzi,Intan Saputra,Gedung Pertanian Lestari,7.94,Menunggu
+KRM-2026-6262,Joko Nasution,Fitri Ramadhan,Gedung Psikologi Harmoni,10.98,Dalam Pengiriman
+KRM-2026-5873,Rani Harahap,Gilang Wulandari,Asrama Melati,1.71,Menunggu
+KRM-2026-4949,Khairul Maulana,Lestari Siregar,Student Center,7.91,Menunggu
+KRM-2026-7032,Zahra Nasution,Salsabila Maulana,GOR Rajawali,2.31,Terkirim
+KRM-2026-1328,Lestari Harahap,Hana Hidayat,Student Center,5.04,Terkirim
+KRM-2026-7927,Putra Lubis,Salsabila Hasibuan,Klinik Kampus,11.49,Dalam Antrean
+KRM-2026-3649,Fitri Kurniawan,Lestari Wulandari,Asrama Melati,3.39,Dalam Pengiriman
+KRM-2026-3094,Lestari Anggraini,Fitri Anggraini,Student Center,3.69,Menunggu
+KRM-2026-2354,Budi Pratama,Nadia Ramadhan,Gedung Pendidikan Pelita,6.43,Menunggu
+KRM-2026-7924,Fitri Sari,Nadia Maulana,Masjid Al-Hikmah,8.27,Dalam Antrean
+KRM-2026-6257,Eka Nasution,Nadia Saputra,Laboratorium Terpadu,8.1,Menunggu
+KRM-2026-7629,Citra Hasibuan,Siti Pratama,Asrama Melati,3.25,Dalam Antrean
+KRM-2026-4993,Eka Saputra,Lestari Pratama,GOR Rajawali,3.35,Menunggu
+KRM-2026-2924,Khairul Pratama,Rani Hasibuan,Gedung Kesehatan Sehati,1.26,Terkirim
+KRM-2026-8262,Citra Putri,Ahmad Nasution,Gedung Pertanian Lestari,7.4,Menunggu
+KRM-2026-5017,Rahmat Maulana,Khairul Hasibuan,Student Center,2.09,Dalam Pengiriman
+KRM-2026-7198,Fajar Harahap,Ahmad Kurniawan,Gedung Teknik Komputasi,1.91,Menunggu
+KRM-2026-6651,Yuni Sari,Intan Saputra,Asrama Melati,1.63,Menunggu
+KRM-2026-3305,Putra Kurniawan,Zahra Sari,Gedung Pascasarjana Bhakti,3.58,Dalam Antrean
+KRM-2026-1460,Nadia Maulana,Intan Hasibuan,Klinik Kampus,10.09,Dalam Pengiriman
+KRM-2026-5978,Indra Siregar,Indra Sari,Aula Merdeka,7.71,Menunggu
+KRM-2026-8704,Salsabila Maulana,Wahyu Nasution,Laboratorium Terpadu,11.07,Dalam Pengiriman
+KRM-2026-8991,Fajar Kurniawan,Citra Lubis,Gedung Pendidikan Pelita,6.58,Menunggu
+KRM-2026-7644,Eka Nasution,Hana Harahap,Laboratorium Terpadu,8.58,Dalam Pengiriman
+KRM-2026-6746,Taufik Nasution,Joko Hasibuan,Gedung Ekonomi Samudra,2.12,Dalam Antrean
+KRM-2026-8417,Yuni Pratama,Intan Kurniawan,Student Center,3.24,Terkirim
+KRM-2026-7201,Hana Putri,Indra Maulana,Gedung Hukum Keadilan,4.93,Dalam Antrean
+KRM-2026-5538,Ahmad Siregar,Indra Ramadhan,Kantin Sentral,12.21,Menunggu
+KRM-2026-5191,Intan Nasution,Rani Putri,Perpustakaan Cakrawala,3.8,Menunggu
+KRM-2026-6235,Ahmad Nasution,Aisyah Wulandari,Kantin Sentral,2.56,Menunggu
+KRM-2026-1262,Joko Anggraini,Rahmat Maulana,Gedung Hukum Keadilan,3.59,Menunggu
+KRM-2026-3171,Rani Harahap,Ahmad Putri,Laboratorium Terpadu,10.71,Dalam Pengiriman
+KRM-2026-7255,Hana Harahap,Intan Hasibuan,Gedung Teknik Komputasi,12.96,Dalam Antrean
+KRM-2026-2517,Taufik Maulana,Rani Maulana,Gedung Psikologi Harmoni,7.84,Dalam Pengiriman
+KRM-2026-3964,Eka Putri,Salsabila Putri,Masjid Al-Hikmah,0.98,Menunggu
+KRM-2026-7382,Rahmat Pratama,Dimas Anggraini,Asrama Melati,1.56,Menunggu
+KRM-2026-5430,Khairul Hidayat,Dimas Siregar,Gedung Pascasarjana Bhakti,1.67,Dalam Pengiriman
+KRM-2026-5620,Joko Kurniawan,Rani Anggraini,Gedung Hukum Keadilan,3.35,Terkirim
+KRM-2026-2197,Maya Hasibuan,Fajar Pratama,Gedung Kesehatan Sehati,2.58,Terkirim
+KRM-2026-8009,Gilang Fauzi,Joko Wulandari,Masjid Al-Hikmah,3.94,Dalam Pengiriman
+KRM-2026-4542,Hana Nasution,Dewi Putri,Laboratorium Terpadu,0.83,Menunggu
+KRM-2026-5103,Wahyu Saputra,Indra Saputra,Aula Merdeka,1.69,Dalam Antrean
+KRM-2026-9173,Lestari Siregar,Fajar Sari,Kantin Sentral,4.09,Menunggu
+KRM-2026-7532,Indra Nasution,Dewi Anggraini,Gedung Kesehatan Sehati,8.91,Dalam Pengiriman
+KRM-2026-1489,Putra Kurniawan,Dimas Fauzi,Perpustakaan Cakrawala,0.75,Menunggu
+KRM-2026-5267,Zahra Fauzi,Eka Kurniawan,Gedung Ekonomi Samudra,1.67,Dalam Antrean
+KRM-2026-1007,Aisyah Putri,Rahmat Ramadhan,Gedung Sains Terapan,1.04,Dibatalkan
+KRM-2026-7603,Aisyah Ramadhan,Nadia Wulandari,Masjid Al-Hikmah,2.69,Dalam Pengiriman
+KRM-2026-5880,Rizki Nasution,Dewi Sari,Masjid Al-Hikmah,14.02,Dalam Antrean
+KRM-2026-2534,Rani Lubis,Dimas Anggraini,Asrama Melati,3.09,Dalam Antrean
+KRM-2026-3503,Zahra Pratama,Aisyah Maulana,Aula Merdeka,4.04,Menunggu
+KRM-2026-5948,Khairul Fauzi,Siti Hidayat,Gedung Psikologi Harmoni,5.45,Dalam Pengiriman
+KRM-2026-6994,Eka Hidayat,Dimas Kurniawan,Gedung Ekonomi Samudra,2.93,Menunggu
+KRM-2026-2476,Rani Saputra,Khairul Anggraini,Masjid Al-Hikmah,11.61,Dalam Pengiriman
+KRM-2026-8861,Eka Saputra,Lestari Putri,Klinik Kampus,1.37,Menunggu
+KRM-2026-3774,Wahyu Lubis,Yuni Anggraini,Student Center,14.53,Menunggu
+KRM-2026-7337,Dewi Ramadhan,Gilang Fauzi,Gedung Pertanian Lestari,11.41,Menunggu
+KRM-2026-8648,Aisyah Lubis,Indra Maulana,Student Center,2.38,Menunggu
+KRM-2026-4287,Gilang Anggraini,Salsabila Fauzi,Aula Merdeka,4.09,Menunggu
+KRM-2026-8908,Salsabila Lubis,Fajar Wulandari,Aula Merdeka,13.18,Menunggu
+KRM-2026-9205,Taufik Maulana,Lestari Siregar,Gedung Hukum Keadilan,0.62,Dalam Antrean
+KRM-2026-2493,Rani Nasution,Maya Kurniawan,Gedung Hukum Keadilan,2.36,Dalam Antrean
+KRM-2026-4945,Dewi Anggraini,Nadia Wulandari,Student Center,1.39,Dalam Pengiriman
+KRM-2026-9507,Eka Wulandari,Rizki Lubis,Klinik Kampus,2.16,Menunggu
+KRM-2026-5220,Eka Kurniawan,Wahyu Wulandari,Kantin Sentral,10.55,Dalam Antrean
+KRM-2026-6426,Indra Hasibuan,Dewi Harahap,Gedung Ekonomi Samudra,11.93,Menunggu
+KRM-2026-8012,Ahmad Anggraini,Gilang Sari,Masjid Al-Hikmah,7.73,Menunggu
+KRM-2026-6659,Rahmat Sari,Yuni Ramadhan,Gedung Hukum Keadilan,1.15,Dalam Antrean
+KRM-2026-5535,Wahyu Wulandari,Joko Hidayat,Gedung Pascasarjana Bhakti,7.56,Menunggu
+KRM-2026-1984,Hana Harahap,Gilang Wulandari,Gedung Hukum Keadilan,0.5,Dalam Pengiriman
+KRM-2026-4195,Fajar Hidayat,Yuni Putri,Gedung Rektorat Garuda,5.28,Dalam Pengiriman
+KRM-2026-8932,Eka Hasibuan,Siti Pratama,Kantin Sentral,2.51,Menunggu
+KRM-2026-6950,Dimas Ramadhan,Rahmat Hasibuan,Gedung Pendidikan Pelita,2.67,Terkirim
+KRM-2026-5581,Ahmad Wulandari,Citra Maulana,Student Center,12.65,Menunggu
+KRM-2026-6906,Putra Lubis,Dewi Siregar,Klinik Kampus,1.61,Dalam Antrean
+KRM-2026-9707,Aisyah Lubis,Rahmat Anggraini,Perpustakaan Cakrawala,4.12,Terkirim
+KRM-2026-3922,Yuni Saputra,Citra Saputra,Gedung Ekonomi Samudra,1.4,Menunggu
+KRM-2026-3164,Dewi Maulana,Fajar Putri,Klinik Kampus,12.37,Dalam Antrean
+KRM-2026-6533,Gilang Hasibuan,Intan Nasution,Masjid Al-Hikmah,11.77,Menunggu
+KRM-2026-8339,Citra Hidayat,Hana Nasution,Gedung Hukum Keadilan,4.91,Dibatalkan
+KRM-2026-5339,Aisyah Anggraini,Budi Saputra,Gedung Pendidikan Pelita,9.63,Menunggu
+KRM-2026-6486,Fitri Siregar,Rahmat Maulana,GOR Rajawali,3.15,Dalam Antrean
+KRM-2026-4592,Khairul Hasibuan,Salsabila Anggraini,Aula Merdeka,7.98,Menunggu
+KRM-2026-7019,Fajar Pratama,Siti Ramadhan,Kantin Sentral,1.57,Menunggu
+KRM-2026-8318,Eka Nasution,Joko Wulandari,Gedung Teknik Komputasi,12.06,Dalam Antrean
+KRM-2026-2696,Fitri Harahap,Dimas Lubis,Asrama Melati,7.48,Dalam Antrean
+KRM-2026-7215,Budi Maulana,Hana Ramadhan,Masjid Al-Hikmah,7.43,Dalam Pengiriman
+KRM-2026-4024,Nadia Ramadhan,Siti Nasution,Gedung Ekonomi Samudra,2.74,Dalam Antrean
+KRM-2026-6925,Ahmad Anggraini,Zahra Lubis,GOR Rajawali,10.12,Dalam Pengiriman
+KRM-2026-5676,Salsabila Wulandari,Eka Hidayat,Gedung Kesehatan Sehati,1.11,Terkirim
+KRM-2026-4162,Aisyah Wulandari,Maya Putri,Gedung Sains Terapan,6.39,Menunggu
+KRM-2026-2435,Budi Anggraini,Hana Lubis,Aula Merdeka,4.28,Dibatalkan
+KRM-2026-8165,Hana Anggraini,Joko Maulana,Gedung Sains Terapan,0.59,Dalam Pengiriman
+KRM-2026-4920,Budi Fauzi,Salsabila Saputra,Gedung Rektorat Garuda,2.87,Dalam Antrean
+KRM-2026-2176,Budi Maulana,Nadia Siregar,Masjid Al-Hikmah,9.25,Menunggu
+KRM-2026-5389,Nadia Harahap,Eka Hasibuan,Gedung Pertanian Lestari,9.39,Menunggu
+KRM-2026-2295,Joko Sari,Fajar Wulandari,Gedung Pertanian Lestari,7.21,Dalam Antrean
+KRM-2026-7075,Intan Hidayat,Indra Lubis,Gedung Psikologi Harmoni,5.66,Terkirim
+KRM-2026-5466,Gilang Pratama,Hana Maulana,Gedung Kesehatan Sehati,1.22,Dalam Pengiriman
+KRM-2026-3364,Salsabila Harahap,Siti Hidayat,Gedung Hukum Keadilan,9.48,Dibatalkan
+KRM-2026-4970,Joko Saputra,Nadia Saputra,Gedung Pascasarjana Bhakti,1.76,Dalam Antrean
+KRM-2026-7557,Rizki Ramadhan,Khairul Harahap,Gedung Pascasarjana Bhakti,1.7,Dalam Antrean
+KRM-2026-7524,Ahmad Maulana,Dewi Siregar,Asrama Melati,5.95,Dibatalkan
+KRM-2026-7967,Siti Pratama,Rizki Hasibuan,GOR Rajawali,6.11,Dalam Antrean
+KRM-2026-1844,Wahyu Ramadhan,Rahmat Kurniawan,Gedung Ekonomi Samudra,2.84,Dalam Antrean
+KRM-2026-6943,Intan Pratama,Yuni Hidayat,Gedung Kesehatan Sehati,3.91,Dalam Antrean
+KRM-2026-5211,Hana Kurniawan,Putra Lubis,Laboratorium Terpadu,5.28,Dalam Antrean
+KRM-2026-8965,Ahmad Harahap,Salsabila Sari,Gedung Hukum Keadilan,12.05,Terkirim
+KRM-2026-6407,Wahyu Hasibuan,Yuni Hasibuan,Gedung Ekonomi Samudra,0.82,Menunggu
+KRM-2026-7002,Nadia Harahap,Indra Pratama,Perpustakaan Cakrawala,6.17,Terkirim
+KRM-2026-7338,Siti Siregar,Budi Fauzi,Klinik Kampus,4.12,Menunggu
+KRM-2026-8070,Budi Hidayat,Nadia Hasibuan,Aula Merdeka,1.34,Menunggu
+KRM-2026-5110,Aisyah Harahap,Lestari Kurniawan,Gedung Pendidikan Pelita,4.32,Dalam Antrean
+KRM-2026-9731,Wahyu Hidayat,Maya Siregar,Gedung Ekonomi Samudra,6.96,Menunggu
+KRM-2026-3331,Taufik Pratama,Rahmat Pratama,GOR Rajawali,13.09,Menunggu
+KRM-2026-8943,Eka Ramadhan,Gilang Hidayat,Aula Merdeka,1.44,Menunggu
+KRM-2026-7497,Lestari Pratama,Hana Fauzi,Aula Merdeka,1.78,Menunggu
+KRM-2026-2250,Dewi Hidayat,Rahmat Sari,Perpustakaan Cakrawala,3.17,Menunggu
+KRM-2026-2245,Rani Putri,Indra Ramadhan,Gedung Pascasarjana Bhakti,1.44,Menunggu
+KRM-2026-3417,Putra Harahap,Siti Harahap,Student Center,4.59,Menunggu
+KRM-2026-4824,Dewi Siregar,Dimas Lubis,Aula Merdeka,4.2,Dalam Antrean
+KRM-2026-6780,Siti Ramadhan,Aisyah Kurniawan,Gedung Pertanian Lestari,7.2,Dalam Pengiriman
+KRM-2026-3977,Fitri Sari,Citra Wulandari,Masjid Al-Hikmah,4.63,Menunggu
+KRM-2026-9900,Aisyah Maulana,Joko Harahap,Aula Merdeka,7.98,Menunggu
+KRM-2026-3817,Dewi Wulandari,Dimas Maulana,GOR Rajawali,4.08,Dalam Antrean
+KRM-2026-2877,Ahmad Nasution,Putra Sari,Gedung Teknik Komputasi,9.59,Menunggu
+KRM-2026-2552,Nadia Kurniawan,Maya Putri,Klinik Kampus,6.04,Dalam Pengiriman
+KRM-2026-3263,Rani Kurniawan,Wahyu Harahap,Gedung Hukum Keadilan,5.89,Dalam Pengiriman
+KRM-2026-4958,Ahmad Kurniawan,Nadia Pratama,Aula Merdeka,2.18,Dalam Pengiriman
+KRM-2026-3859,Budi Ramadhan,Rahmat Ramadhan,Gedung Psikologi Harmoni,1.95,Dalam Pengiriman
+KRM-2026-6513,Hana Ramadhan,Siti Sari,Gedung Ekonomi Samudra,2.1,Dalam Pengiriman
+KRM-2026-7150,Yuni Wulandari,Zahra Fauzi,Gedung Pascasarjana Bhakti,3.93,Dalam Antrean
+KRM-2026-9478,Yuni Lubis,Dimas Maulana,Gedung Teknik Komputasi,8.56,Dalam Antrean
+KRM-2026-2438,Yuni Hasibuan,Wahyu Wulandari,Masjid Al-Hikmah,1.91,Dalam Antrean
+KRM-2026-2905,Taufik Siregar,Citra Saputra,Laboratorium Terpadu,7.77,Menunggu
+KRM-2026-9337,Rizki Nasution,Budi Kurniawan,Klinik Kampus,5.22,Menunggu
+KRM-2026-5941,Gilang Sari,Citra Wulandari,Gedung Kesehatan Sehati,1.01,Dibatalkan
+KRM-2026-2698,Rahmat Putri,Hana Fauzi,Masjid Al-Hikmah,3.3,Menunggu
+KRM-2026-7531,Khairul Putri,Lestari Saputra,Gedung Pertanian Lestari,5.58,Dalam Antrean
+KRM-2026-6383,Siti Pratama,Ahmad Ramadhan,Perpustakaan Cakrawala,5.65,Dalam Antrean
+KRM-2026-7237,Aisyah Hasibuan,Putra Sari,Gedung Ekonomi Samudra,4.06,Dalam Pengiriman
+KRM-2026-9714,Hana Anggraini,Eka Pratama,Gedung Rektorat Garuda,11.18,Dalam Pengiriman
+KRM-2026-3436,Zahra Fauzi,Rahmat Harahap,Klinik Kampus,7.27,Menunggu
+KRM-2026-1931,Rani Pratama,Salsabila Fauzi,Gedung Rektorat Garuda,7.09,Menunggu
+KRM-2026-3274,Fitri Sari,Salsabila Saputra,GOR Rajawali,6.52,Menunggu
+KRM-2026-2049,Intan Harahap,Putra Saputra,Student Center,2.22,Dalam Antrean
+KRM-2026-1552,Hana Nasution,Siti Siregar,Gedung Pendidikan Pelita,7.59,Menunggu
+KRM-2026-3092,Siti Hidayat,Fajar Fauzi,Gedung Pascasarjana Bhakti,5.48,Dalam Antrean
+KRM-2026-9500,Taufik Hasibuan,Taufik Nasution,Aula Merdeka,10.88,Menunggu
+KRM-2026-3533,Rani Anggraini,Lestari Saputra,Kantin Sentral,3.71,Menunggu
+KRM-2026-9388,Indra Fauzi,Siti Wulandari,Gedung Kesehatan Sehati,3.91,Menunggu
+KRM-2026-1324,Rahmat Sari,Putra Pratama,Aula Merdeka,5.76,Dalam Antrean
+KRM-2026-4950,Rahmat Nasution,Indra Putri,Asrama Melati,9.98,Dibatalkan
+KRM-2026-6673,Indra Fauzi,Indra Hasibuan,Perpustakaan Cakrawala,2.41,Dibatalkan
+KRM-2026-8045,Fitri Lubis,Budi Maulana,Masjid Al-Hikmah,6.83,Menunggu
+KRM-2026-7057,Fajar Siregar,Wahyu Hidayat,GOR Rajawali,8.41,Menunggu
+KRM-2026-7079,Salsabila Saputra,Aisyah Pratama,Gedung Ekonomi Samudra,8.24,Menunggu
+KRM-2026-2618,Nadia Hasibuan,Fitri Kurniawan,Gedung Pascasarjana Bhakti,0.84,Terkirim
+KRM-2026-8715,Khairul Maulana,Lestari Fauzi,Masjid Al-Hikmah,2.55,Dalam Antrean
+KRM-2026-9591,Indra Putri,Maya Maulana,Gedung Pendidikan Pelita,12.6,Menunggu
+KRM-2026-2733,Eka Siregar,Indra Fauzi,Laboratorium Terpadu,7.66,Dalam Antrean
+KRM-2026-5975,Eka Ramadhan,Yuni Pratama,Aula Merdeka,5.29,Dalam Pengiriman
+KRM-2026-7670,Hana Hasibuan,Budi Wulandari,Gedung Kesehatan Sehati,11.93,Menunggu
+KRM-2026-7633,Intan Ramadhan,Dimas Sari,Kantin Sentral,1.54,Dalam Pengiriman
+KRM-2026-3667,Siti Nasution,Khairul Harahap,Klinik Kampus,8.08,Menunggu
+KRM-2026-5425,Fitri Kurniawan,Rahmat Kurniawan,Gedung Ekonomi Samudra,6.81,Menunggu
+KRM-2026-4641,Rani Lubis,Intan Fauzi,Kantin Sentral,8.52,Dalam Pengiriman
+KRM-2026-9093,Ahmad Pratama,Zahra Wulandari,Aula Merdeka,5.25,Dalam Antrean
+KRM-2026-5540,Zahra Harahap,Zahra Siregar,Gedung Pendidikan Pelita,3.48,Dibatalkan
+KRM-2026-9222,Dimas Siregar,Intan Fauzi,Perpustakaan Cakrawala,9.98,Terkirim
+KRM-2026-2194,Rizki Lubis,Nadia Hasibuan,Gedung Psikologi Harmoni,1.49,Dalam Antrean
+KRM-2026-5806,Fitri Wulandari,Gilang Lubis,Gedung Kesehatan Sehati,7.2,Dalam Antrean
+KRM-2026-6895,Taufik Maulana,Eka Kurniawan,Gedung Pendidikan Pelita,3.73,Menunggu
+KRM-2026-2430,Joko Kurniawan,Siti Saputra,Gedung Hukum Keadilan,13.28,Dalam Antrean
+KRM-2026-9008,Hana Nasution,Lestari Hidayat,Aula Merdeka,0.66,Menunggu
+KRM-2026-6482,Ahmad Kurniawan,Indra Hasibuan,Asrama Melati,3.62,Menunggu
+KRM-2026-3155,Salsabila Maulana,Ahmad Fauzi,Gedung Hukum Keadilan,11.07,Menunggu
+KRM-2026-7508,Gilang Nasution,Hana Harahap,Gedung Pendidikan Pelita,4.52,Dalam Antrean
+KRM-2026-2432,Salsabila Ramadhan,Joko Hidayat,Masjid Al-Hikmah,2.17,Terkirim
+KRM-2026-5699,Yuni Sari,Zahra Kurniawan,Gedung Psikologi Harmoni,8.35,Dalam Antrean
+KRM-2026-1837,Aisyah Harahap,Hana Sari,Gedung Pertanian Lestari,13.11,Menunggu
+KRM-2026-6826,Intan Anggraini,Ahmad Lubis,Gedung Pendidikan Pelita,6.4,Dalam Antrean
+KRM-2026-7757,Lestari Sari,Rahmat Siregar,Gedung Psikologi Harmoni,6.54,Menunggu
+KRM-2026-4057,Taufik Pratama,Intan Saputra,Masjid Al-Hikmah,7.0,Menunggu
+KRM-2026-5233,Citra Lubis,Nadia Putri,Gedung Ekonomi Samudra,2.63,Menunggu
+KRM-2026-8817,Dimas Saputra,Khairul Lubis,Gedung Kesehatan Sehati,6.21,Dalam Antrean
+KRM-2026-6889,Taufik Pratama,Indra Anggraini,Gedung Psikologi Harmoni,1.87,Menunggu
+KRM-2026-9927,Rahmat Ramadhan,Ahmad Sari,Gedung Pertanian Lestari,12.09,Menunggu
+KRM-2026-5897,Budi Hidayat,Ahmad Siregar,Gedung Hukum Keadilan,9.07,Dalam Antrean
+KRM-2026-5142,Dimas Sari,Gilang Nasution,Laboratorium Terpadu,3.35,Dalam Antrean
+KRM-2026-3613,Ahmad Sari,Maya Putri,Gedung Pertanian Lestari,3.58,Menunggu
+KRM-2026-6209,Gilang Fauzi,Rani Lubis,Asrama Melati,4.97,Menunggu
+KRM-2026-9790,Khairul Anggraini,Rani Saputra,Gedung Ekonomi Samudra,7.13,Dibatalkan
+KRM-2026-4323,Budi Pratama,Wahyu Harahap,Gedung Pendidikan Pelita,4.36,Terkirim
+KRM-2026-4334,Citra Wulandari,Khairul Kurniawan,Student Center,5.75,Dalam Antrean
+KRM-2026-8857,Hana Siregar,Indra Hidayat,Gedung Rektorat Garuda,12.38,Menunggu
+KRM-2026-7609,Dewi Anggraini,Fajar Wulandari,Gedung Ekonomi Samudra,8.24,Terkirim
+KRM-2026-9328,Wahyu Putri,Joko Maulana,Gedung Hukum Keadilan,0.58,Dibatalkan
+KRM-2026-7852,Dewi Saputra,Maya Ramadhan,Gedung Pendidikan Pelita,2.3,Menunggu
+KRM-2026-4613,Lestari Saputra,Indra Pratama,Student Center,8.17,Menunggu
+KRM-2026-8725,Dimas Putri,Maya Putri,Gedung Psikologi Harmoni,3.25,Dalam Antrean
+KRM-2026-3456,Dimas Ramadhan,Fitri Hidayat,Perpustakaan Cakrawala,9.55,Menunggu
+KRM-2026-6256,Ahmad Pratama,Citra Nasution,Gedung Pertanian Lestari,13.37,Terkirim
+KRM-2026-4656,Rahmat Ramadhan,Zahra Kurniawan,Laboratorium Terpadu,6.92,Menunggu
+KRM-2026-7807,Eka Nasution,Joko Hasibuan,Gedung Kesehatan Sehati,1.11,Menunggu
+KRM-2026-3349,Rani Kurniawan,Lestari Siregar,Masjid Al-Hikmah,5.89,Menunggu
+KRM-2026-4193,Gilang Pratama,Rizki Saputra,Klinik Kampus,13.32,Dalam Pengiriman
+KRM-2026-7588,Hana Ramadhan,Indra Wulandari,Gedung Ekonomi Samudra,7.46,Menunggu
+KRM-2026-2777,Ahmad Kurniawan,Fitri Harahap,Klinik Kampus,7.43,Dalam Pengiriman
+KRM-2026-8910,Yuni Saputra,Nadia Siregar,Gedung Kesehatan Sehati,4.0,Menunggu
+KRM-2026-2503,Budi Maulana,Zahra Saputra,Gedung Ekonomi Samudra,5.43,Dalam Antrean
+KRM-2026-7015,Hana Putri,Salsabila Lubis,Gedung Hukum Keadilan,2.09,Menunggu
+KRM-2026-9949,Intan Maulana,Fitri Pratama,Gedung Psikologi Harmoni,7.25,Dibatalkan
+KRM-2026-5471,Zahra Siregar,Hana Maulana,GOR Rajawali,3.02,Menunggu
+KRM-2026-3933,Gilang Fauzi,Yuni Hidayat,Gedung Hukum Keadilan,11.48,Terkirim
+KRM-2026-5841,Maya Saputra,Nadia Siregar,Asrama Melati,8.86,Dalam Antrean
+KRM-2026-6044,Wahyu Kurniawan,Dimas Wulandari,Perpustakaan Cakrawala,0.89,Dibatalkan
+KRM-2026-4461,Taufik Kurniawan,Zahra Saputra,Laboratorium Terpadu,7.05,Terkirim
+KRM-2026-6446,Salsabila Nasution,Wahyu Ramadhan,GOR Rajawali,6.94,Terkirim
+KRM-2026-6408,Yuni Hasibuan,Rizki Nasution,Gedung Teknik Komputasi,11.4,Dalam Antrean
+KRM-2026-3807,Hana Putri,Rahmat Fauzi,Gedung Psikologi Harmoni,3.35,Dalam Antrean
+KRM-2026-4416,Siti Anggraini,Zahra Hasibuan,Gedung Sains Terapan,1.03,Dalam Antrean
+KRM-2026-7711,Fajar Saputra,Putra Hidayat,Gedung Pascasarjana Bhakti,1.59,Dalam Pengiriman
+KRM-2026-6963,Fitri Wulandari,Zahra Nasution,Gedung Pascasarjana Bhakti,1.88,Dalam Antrean
+KRM-2026-6670,Nadia Putri,Zahra Ramadhan,Perpustakaan Cakrawala,3.63,Dalam Pengiriman
+KRM-2026-2966,Dimas Lubis,Rani Siregar,Perpustakaan Cakrawala,1.2,Dalam Antrean
+KRM-2026-5009,Maya Wulandari,Dewi Anggraini,GOR Rajawali,2.52,Dibatalkan
+KRM-2026-9015,Budi Hasibuan,Joko Kurniawan,Gedung Psikologi Harmoni,4.75,Menunggu
+KRM-2026-6411,Indra Hidayat,Siti Lubis,GOR Rajawali,6.95,Dalam Pengiriman
+KRM-2026-8180,Indra Putri,Nadia Kurniawan,Gedung Sains Terapan,0.88,Menunggu
+KRM-2026-9586,Zahra Siregar,Joko Saputra,Gedung Hukum Keadilan,2.47,Menunggu
+KRM-2026-1029,Ahmad Nasution,Dimas Saputra,Kantin Sentral,1.08,Menunggu
+KRM-2026-2169,Rahmat Nasution,Dimas Ramadhan,Kantin Sentral,1.75,Menunggu
+KRM-2026-5989,Taufik Maulana,Dimas Nasution,Gedung Psikologi Harmoni,3.83,Dalam Pengiriman
+KRM-2026-1132,Rahmat Saputra,Dimas Maulana,Gedung Pertanian Lestari,8.94,Menunggu
+KRM-2026-5915,Aisyah Sari,Fajar Fauzi,Aula Merdeka,1.59,Terkirim
+KRM-2026-3644,Taufik Lubis,Dimas Harahap,Gedung Teknik Komputasi,0.8,Menunggu
+KRM-2026-2489,Rizki Anggraini,Lestari Hidayat,Gedung Ekonomi Samudra,2.19,Dalam Antrean
+KRM-2026-5887,Salsabila Sari,Wahyu Maulana,Kantin Sentral,0.54,Terkirim
+KRM-2026-5719,Gilang Saputra,Yuni Ramadhan,Gedung Rektorat Garuda,1.24,Terkirim
+KRM-2026-6753,Lestari Ramadhan,Salsabila Hasibuan,Kantin Sentral,4.22,Terkirim
+KRM-2026-5761,Indra Kurniawan,Rahmat Harahap,Gedung Kesehatan Sehati,3.93,Dalam Pengiriman
+KRM-2026-3700,Eka Siregar,Indra Kurniawan,Gedung Sains Terapan,5.45,Menunggu
+KRM-2026-3559,Zahra Kurniawan,Budi Putri,Asrama Melati,9.23,Menunggu
+KRM-2026-1614,Zahra Saputra,Siti Anggraini,Gedung Kesehatan Sehati,1.81,Menunggu
+KRM-2026-1200,Zahra Maulana,Fajar Hasibuan,Gedung Psikologi Harmoni,3.72,Dalam Pengiriman
+KRM-2026-8382,Yuni Nasution,Indra Hasibuan,Aula Merdeka,4.77,Menunggu
+KRM-2026-7303,Maya Anggraini,Rani Siregar,Gedung Kesehatan Sehati,10.06,Dalam Antrean
+KRM-2026-1692,Joko Hidayat,Nadia Nasution,Gedung Rektorat Garuda,8.09,Menunggu
+KRM-2026-9230,Fajar Saputra,Wahyu Fauzi,Asrama Melati,5.6,Terkirim
+KRM-2026-1410,Khairul Fauzi,Intan Anggraini,Gedung Psikologi Harmoni,1.49,Menunggu
+KRM-2026-1082,Fajar Sari,Maya Kurniawan,Gedung Hukum Keadilan,0.65,Menunggu
+KRM-2026-2315,Dewi Hidayat,Hana Kurniawan,Gedung Hukum Keadilan,10.87,Menunggu
+KRM-2026-3825,Gilang Wulandari,Dimas Fauzi,Kantin Sentral,8.73,Dalam Pengiriman
+KRM-2026-2101,Taufik Ramadhan,Yuni Putri,Gedung Psikologi Harmoni,2.93,Dalam Pengiriman
+KRM-2026-5283,Khairul Nasution,Rizki Harahap,Gedung Hukum Keadilan,12.57,Menunggu
+KRM-2026-4006,Intan Pratama,Salsabila Anggraini,Kantin Sentral,2.53,Dalam Pengiriman
+KRM-2026-2297,Citra Pratama,Dimas Anggraini,Aula Merdeka,8.76,Dibatalkan
+KRM-2026-8968,Zahra Ramadhan,Aisyah Saputra,Gedung Pertanian Lestari,3.27,Dalam Pengiriman
+KRM-2026-9056,Putra Siregar,Aisyah Ramadhan,Gedung Ekonomi Samudra,2.97,Dalam Pengiriman
+KRM-2026-5584,Taufik Fauzi,Citra Kurniawan,Gedung Ekonomi Samudra,10.3,Dalam Pengiriman
+KRM-2026-6841,Fitri Hidayat,Putra Hasibuan,GOR Rajawali,1.51,Menunggu
+KRM-2026-5623,Siti Hasibuan,Fitri Fauzi,Gedung Rektorat Garuda,1.23,Dibatalkan
+KRM-2026-4300,Khairul Putri,Rahmat Hidayat,Gedung Teknik Komputasi,9.38,Menunggu
+KRM-2026-2414,Nadia Saputra,Khairul Ramadhan,Aula Merdeka,3.77,Dalam Pengiriman
+KRM-2026-6346,Khairul Kurniawan,Ahmad Hasibuan,Kantin Sentral,1.95,Terkirim
+KRM-2026-4636,Dimas Pratama,Intan Lubis,Gedung Pendidikan Pelita,1.16,Dibatalkan
+KRM-2026-3642,Eka Fauzi,Fitri Anggraini,Perpustakaan Cakrawala,1.5,Terkirim
+KRM-2026-2973,Fajar Anggraini,Aisyah Lubis,Perpustakaan Cakrawala,4.14,Dalam Pengiriman
+KRM-2026-5412,Dimas Putri,Lestari Saputra,Student Center,6.42,Dalam Antrean
+KRM-2026-5821,Salsabila Saputra,Indra Wulandari,Masjid Al-Hikmah,5.36,Menunggu
+KRM-2026-7106,Salsabila Lubis,Indra Siregar,Kantin Sentral,4.65,Dibatalkan
+KRM-2026-6369,Dimas Putri,Khairul Nasution,Asrama Melati,9.77,Menunggu
+KRM-2026-2401,Rani Harahap,Siti Harahap,Gedung Pascasarjana Bhakti,6.91,Menunggu
+KRM-2026-7564,Fitri Sari,Lestari Ramadhan,Aula Merdeka,7.57,Terkirim
+KRM-2026-6611,Eka Maulana,Eka Fauzi,Asrama Melati,1.0,Dalam Pengiriman
+KRM-2026-1703,Ahmad Saputra,Eka Wulandari,Gedung Sains Terapan,5.05,Menunggu
+KRM-2026-7271,Dewi Harahap,Dewi Wulandari,Gedung Rektorat Garuda,7.46,Menunggu
+KRM-2026-9396,Dimas Maulana,Taufik Siregar,Masjid Al-Hikmah,0.4,Menunggu
+KRM-2026-1425,Budi Harahap,Yuni Lubis,Gedung Pascasarjana Bhakti,5.08,Menunggu
+KRM-2026-5556,Rani Maulana,Joko Anggraini,Gedung Teknik Komputasi,11.42,Terkirim
+KRM-2026-2448,Khairul Ramadhan,Yuni Sari,Aula Merdeka,11.48,Terkirim
+KRM-2026-1755,Gilang Pratama,Intan Pratama,Gedung Psikologi Harmoni,5.43,Menunggu
+KRM-2026-4372,Rani Sari,Fajar Lubis,Gedung Sains Terapan,3.61,Dalam Pengiriman
+KRM-2026-3388,Lestari Nasution,Joko Wulandari,Gedung Teknik Komputasi,4.95,Menunggu
+KRM-2026-3450,Hana Ramadhan,Citra Saputra,Gedung Pascasarjana Bhakti,2.39,Menunggu
+KRM-2026-8575,Putra Hidayat,Fitri Kurniawan,GOR Rajawali,0.79,Menunggu
+KRM-2026-5372,Rahmat Putri,Aisyah Fauzi,Masjid Al-Hikmah,2.9,Menunggu
+KRM-2026-3181,Indra Siregar,Ahmad Fauzi,Gedung Psikologi Harmoni,4.2,Menunggu
+KRM-2026-7977,Hana Hasibuan,Rani Fauzi,Masjid Al-Hikmah,2.11,Menunggu
+KRM-2026-4197,Intan Sari,Aisyah Pratama,Klinik Kampus,1.94,Dalam Antrean
+KRM-2026-8879,Salsabila Sari,Rizki Wulandari,Gedung Kesehatan Sehati,3.17,Menunggu
+KRM-2026-8437,Fitri Pratama,Dimas Siregar,Gedung Pendidikan Pelita,11.24,Dalam Pengiriman
+KRM-2026-8620,Hana Siregar,Aisyah Maulana,Gedung Rektorat Garuda,5.94,Menunggu
+KRM-2026-6380,Zahra Kurniawan,Rizki Kurniawan,Gedung Teknik Komputasi,5.88,Dalam Antrean
+KRM-2026-2671,Fajar Saputra,Rani Fauzi,Gedung Pascasarjana Bhakti,13.13,Dibatalkan
+KRM-2026-6320,Salsabila Wulandari,Siti Pratama,Gedung Teknik Komputasi,6.8,Dalam Pengiriman
+KRM-2026-6080,Lestari Lubis,Lestari Sari,Gedung Kesehatan Sehati,3.15,Menunggu
+KRM-2026-2956,Fitri Hidayat,Joko Maulana,Gedung Teknik Komputasi,2.29,Dalam Antrean
+KRM-2026-1116,Rahmat Pratama,Maya Pratama,Gedung Teknik Komputasi,5.58,Dalam Pengiriman
+KRM-2026-8999,Fitri Ramadhan,Rani Hasibuan,Gedung Rektorat Garuda,7.11,Menunggu
+KRM-2026-2710,Eka Lubis,Dewi Nasution,Gedung Ekonomi Samudra,8.65,Dalam Antrean
+KRM-2026-2652,Zahra Hasibuan,Lestari Hidayat,Gedung Kesehatan Sehati,4.11,Dalam Antrean
+KRM-2026-1354,Joko Wulandari,Khairul Wulandari,GOR Rajawali,5.69,Terkirim
+KRM-2026-3041,Budi Nasution,Yuni Hidayat,Gedung Teknik Komputasi,5.15,Menunggu
+KRM-2026-9378,Salsabila Ramadhan,Wahyu Lubis,Gedung Hukum Keadilan,3.32,Dalam Antrean
+KRM-2026-9891,Khairul Anggraini,Hana Maulana,Masjid Al-Hikmah,3.56,Dalam Pengiriman
+KRM-2026-6529,Gilang Ramadhan,Yuni Maulana,Gedung Pertanian Lestari,2.6,Dalam Antrean
+KRM-2026-5503,Citra Sari,Rizki Putri,Klinik Kampus,7.92,Dalam Antrean
+KRM-2026-3010,Fitri Ramadhan,Budi Ramadhan,Gedung Teknik Komputasi,1.5,Menunggu
+KRM-2026-3161,Aisyah Harahap,Zahra Hasibuan,Gedung Sains Terapan,5.82,Dalam Antrean
+KRM-2026-9360,Aisyah Siregar,Siti Wulandari,Kantin Sentral,2.37,Menunggu
+KRM-2026-6835,Khairul Pratama,Fitri Fauzi,Klinik Kampus,3.64,Menunggu
+KRM-2026-2164,Eka Hidayat,Indra Maulana,Gedung Teknik Komputasi,0.38,Menunggu
+KRM-2026-1764,Fajar Harahap,Maya Saputra,Gedung Pertanian Lestari,4.53,Menunggu
+KRM-2026-7846,Maya Hidayat,Eka Sari,Kantin Sentral,9.53,Dalam Pengiriman
+KRM-2026-2836,Indra Hidayat,Wahyu Siregar,Kantin Sentral,0.84,Menunggu
+KRM-2026-9164,Maya Lubis,Rizki Harahap,Aula Merdeka,10.66,Dalam Antrean
+KRM-2026-1137,Intan Kurniawan,Hana Putri,Asrama Melati,4.7,Menunggu
+KRM-2026-4801,Putra Saputra,Dewi Ramadhan,Gedung Teknik Komputasi,13.45,Menunggu
+KRM-2026-2507,Taufik Kurniawan,Nadia Hasibuan,Gedung Pascasarjana Bhakti,5.29,Dalam Pengiriman
+KRM-2026-4240,Indra Ramadhan,Rani Anggraini,Gedung Pendidikan Pelita,4.35,Menunggu
+KRM-2026-8294,Ahmad Siregar,Khairul Ramadhan,Gedung Sains Terapan,10.45,Menunggu
+KRM-2026-9602,Budi Fauzi,Budi Lubis,Gedung Sains Terapan,9.38,Menunggu
+KRM-2026-7693,Gilang Hidayat,Ahmad Kurniawan,Perpustakaan Cakrawala,3.08,Dalam Pengiriman
+KRM-2026-8935,Indra Harahap,Joko Lubis,Gedung Rektorat Garuda,4.17,Dalam Antrean
+KRM-2026-2974,Intan Anggraini,Gilang Kurniawan,Gedung Pendidikan Pelita,4.66,Dalam Antrean
+KRM-2026-4662,Rahmat Nasution,Lestari Putri,GOR Rajawali,5.12,Dalam Pengiriman
+KRM-2026-3693,Rani Kurniawan,Dewi Maulana,Laboratorium Terpadu,4.48,Dalam Antrean
+KRM-2026-1263,Yuni Putri,Aisyah Saputra,Gedung Rektorat Garuda,11.86,Dalam Antrean
+KRM-2026-2415,Khairul Maulana,Taufik Maulana,Student Center,5.52,Dalam Pengiriman
+KRM-2026-4702,Gilang Kurniawan,Fitri Siregar,Gedung Kesehatan Sehati,4.06,Dalam Pengiriman
+KRM-2026-4043,Hana Lubis,Indra Hasibuan,Gedung Rektorat Garuda,1.4,Dibatalkan
+KRM-2026-4380,Fitri Wulandari,Dimas Hidayat,Kantin Sentral,5.64,Menunggu
+KRM-2026-7747,Eka Saputra,Budi Harahap,Gedung Pertanian Lestari,0.93,Dalam Antrean
+KRM-2026-6086,Yuni Kurniawan,Rizki Wulandari,Gedung Ekonomi Samudra,4.26,Menunggu
+KRM-2026-9054,Wahyu Fauzi,Indra Fauzi,Gedung Sains Terapan,6.29,Dalam Antrean
+KRM-2026-5438,Intan Pratama,Lestari Hidayat,GOR Rajawali,10.25,Menunggu
+KRM-2026-6628,Dimas Hasibuan,Rahmat Hidayat,Gedung Sains Terapan,7.05,Dalam Antrean
+KRM-2026-9237,Dimas Kurniawan,Gilang Putri,Masjid Al-Hikmah,3.58,Menunggu
+KRM-2026-7501,Dimas Kurniawan,Aisyah Anggraini,Laboratorium Terpadu,12.81,Dalam Antrean
+KRM-2026-5685,Nadia Hidayat,Dewi Putri,Kantin Sentral,9.73,Menunggu
+KRM-2026-9937,Siti Hasibuan,Intan Kurniawan,Perpustakaan Cakrawala,6.12,Menunggu
+KRM-2026-5326,Fitri Ramadhan,Rani Fauzi,Masjid Al-Hikmah,5.23,Menunggu
+KRM-2026-9094,Rizki Ramadhan,Citra Fauzi,Gedung Teknik Komputasi,7.22,Menunggu
+KRM-2026-3030,Yuni Fauzi,Budi Harahap,Gedung Sains Terapan,6.53,Menunggu
+KRM-2026-2748,Salsabila Saputra,Khairul Wulandari,Kantin Sentral,6.18,Terkirim
+KRM-2026-5251,Yuni Lubis,Zahra Lubis,Gedung Ekonomi Samudra,10.77,Menunggu
+KRM-2026-8655,Budi Sari,Salsabila Harahap,Gedung Sains Terapan,2.18,Menunggu
+KRM-2026-8979,Zahra Fauzi,Budi Maulana,Perpustakaan Cakrawala,6.23,Terkirim
+KRM-2026-7759,Rizki Sari,Indra Maulana,Laboratorium Terpadu,4.57,Menunggu
+KRM-2026-3766,Budi Maulana,Lestari Wulandari,Gedung Teknik Komputasi,6.08,Menunggu
+KRM-2026-5592,Lestari Putri,Joko Kurniawan,Aula Merdeka,2.18,Menunggu
+KRM-2026-7325,Joko Hasibuan,Fajar Hasibuan,Student Center,6.02,Dalam Antrean
+KRM-2026-4495,Dewi Maulana,Intan Sari,Gedung Psikologi Harmoni,2.23,Dalam Antrean
+KRM-2026-7016,Lestari Fauzi,Citra Fauzi,Klinik Kampus,5.63,Terkirim
+KRM-2026-7009,Salsabila Kurniawan,Salsabila Siregar,Gedung Kesehatan Sehati,1.58,Dalam Pengiriman
+KRM-2026-3639,Maya Nasution,Dimas Siregar,Aula Merdeka,5.26,Dalam Pengiriman
+KRM-2026-7212,Rani Anggraini,Hana Sari,Laboratorium Terpadu,7.42,Menunggu
+KRM-2026-3389,Lestari Ramadhan,Hana Ramadhan,Gedung Hukum Keadilan,3.98,Menunggu
+KRM-2026-9151,Zahra Anggraini,Hana Saputra,Student Center,1.81,Menunggu
+KRM-2026-7446,Citra Putri,Budi Siregar,Laboratorium Terpadu,5.55,Menunggu
+KRM-2026-8721,Yuni Harahap,Hana Pratama,Klinik Kampus,2.09,Dibatalkan
+KRM-2026-5496,Rizki Maulana,Rahmat Ramadhan,Gedung Pertanian Lestari,4.95,Terkirim
+KRM-2026-9401,Indra Nasution,Fitri Ramadhan,Gedung Pascasarjana Bhakti,6.52,Dalam Pengiriman
+KRM-2026-1444,Indra Pratama,Dewi Fauzi,Asrama Melati,2.25,Dalam Pengiriman
+KRM-2026-8410,Wahyu Anggraini,Joko Hidayat,Masjid Al-Hikmah,1.98,Menunggu
+KRM-2026-7110,Salsabila Maulana,Dewi Wulandari,Gedung Sains Terapan,5.69,Dalam Pengiriman
+KRM-2026-2084,Dewi Putri,Nadia Harahap,Laboratorium Terpadu,11.66,Menunggu
+KRM-2026-8916,Dimas Siregar,Lestari Pratama,Gedung Psikologi Harmoni,10.06,Menunggu
+KRM-2026-9182,Lestari Kurniawan,Gilang Lubis,Gedung Kesehatan Sehati,14.72,Menunggu
+KRM-2026-3303,Lestari Pratama,Budi Nasution,Gedung Hukum Keadilan,9.82,Menunggu
+KRM-2026-1561,Intan Anggraini,Budi Maulana,Gedung Rektorat Garuda,3.9,Dalam Antrean
+KRM-2026-1380,Salsabila Wulandari,Gilang Kurniawan,Gedung Hukum Keadilan,7.35,Terkirim
+KRM-2026-3166,Lestari Nasution,Nadia Hidayat,Gedung Pendidikan Pelita,2.73,Menunggu
+KRM-2026-2600,Taufik Saputra,Lestari Sari,Gedung Kesehatan Sehati,5.61,Menunggu
+KRM-2026-8349,Putra Anggraini,Dimas Hidayat,Klinik Kampus,4.24,Dalam Pengiriman
+KRM-2026-5872,Salsabila Wulandari,Salsabila Ramadhan,Gedung Teknik Komputasi,4.7,Menunggu
+KRM-2026-6503,Hana Pratama,Yuni Hasibuan,Gedung Sains Terapan,8.2,Dalam Antrean
+KRM-2026-8184,Citra Ramadhan,Rani Saputra,Gedung Hukum Keadilan,1.19,Menunggu
+KRM-2026-5831,Joko Hidayat,Hana Hidayat,GOR Rajawali,3.77,Dalam Antrean
+KRM-2026-3067,Taufik Lubis,Rahmat Maulana,Gedung Kesehatan Sehati,6.25,Menunggu
+KRM-2026-1769,Budi Nasution,Gilang Hasibuan,Gedung Psikologi Harmoni,4.82,Terkirim
+KRM-2026-3309,Ahmad Putri,Fajar Siregar,GOR Rajawali,9.48,Menunggu
+KRM-2026-6048,Wahyu Ramadhan,Intan Pratama,Gedung Pendidikan Pelita,7.39,Dalam Antrean
+KRM-2026-1943,Nadia Hasibuan,Citra Saputra,Laboratorium Terpadu,8.24,Terkirim
+KRM-2026-3585,Joko Saputra,Eka Fauzi,Gedung Kesehatan Sehati,1.33,Dalam Pengiriman
+KRM-2026-8664,Zahra Saputra,Dewi Putri,Gedung Kesehatan Sehati,5.58,Dalam Pengiriman
+KRM-2026-3925,Maya Wulandari,Citra Wulandari,Laboratorium Terpadu,2.72,Dalam Pengiriman
+KRM-2026-9638,Intan Hidayat,Dewi Siregar,Gedung Kesehatan Sehati,1.74,Dalam Pengiriman
+KRM-2026-7362,Khairul Hasibuan,Siti Hidayat,Gedung Teknik Komputasi,1.76,Terkirim
+KRM-2026-2418,Dewi Fauzi,Taufik Pratama,Student Center,5.17,Dalam Antrean
+KRM-2026-9583,Eka Putri,Rahmat Nasution,GOR Rajawali,6.19,Menunggu
+KRM-2026-8944,Budi Wulandari,Budi Hasibuan,Gedung Psikologi Harmoni,5.39,Menunggu
+KRM-2026-8920,Zahra Kurniawan,Salsabila Maulana,Laboratorium Terpadu,10.37,Dalam Antrean
+KRM-2026-8004,Ahmad Putri,Fitri Putri,Gedung Ekonomi Samudra,5.08,Menunggu
+KRM-2026-9286,Wahyu Sari,Rizki Kurniawan,Gedung Rektorat Garuda,4.73,Menunggu
+KRM-2026-5098,Rahmat Anggraini,Lestari Kurniawan,Gedung Sains Terapan,1.84,Dalam Antrean
+KRM-2026-8290,Maya Fauzi,Siti Saputra,Gedung Ekonomi Samudra,0.33,Menunggu
+KRM-2026-1239,Fajar Fauzi,Dimas Sari,Klinik Kampus,4.55,Menunggu
+KRM-2026-1619,Yuni Nasution,Siti Lubis,Gedung Psikologi Harmoni,7.37,Menunggu
+KRM-2026-7170,Fajar Ramadhan,Indra Putri,Gedung Pascasarjana Bhakti,3.23,Dibatalkan
+KRM-2026-7549,Taufik Maulana,Putra Hasibuan,Aula Merdeka,3.86,Menunggu
+KRM-2026-8558,Putra Nasution,Rizki Anggraini,Asrama Melati,1.88,Dalam Pengiriman
+KRM-2026-5586,Maya Lubis,Gilang Ramadhan,Gedung Rektorat Garuda,1.84,Dalam Antrean
+KRM-2026-6686,Intan Lubis,Budi Hidayat,Gedung Sains Terapan,2.49,Dalam Pengiriman
+KRM-2026-7669,Dimas Wulandari,Rani Anggraini,Perpustakaan Cakrawala,8.49,Menunggu
+KRM-2026-6458,Siti Hidayat,Fitri Kurniawan,Gedung Psikologi Harmoni,3.7,Terkirim
+KRM-2026-2429,Taufik Wulandari,Eka Putri,Gedung Sains Terapan,4.99,Dalam Pengiriman
+KRM-2026-2835,Aisyah Sari,Yuni Fauzi,Gedung Psikologi Harmoni,4.92,Menunggu
+KRM-2026-6493,Rani Anggraini,Rahmat Pratama,Perpustakaan Cakrawala,8.42,Menunggu
+KRM-2026-2622,Eka Sari,Joko Ramadhan,Gedung Pascasarjana Bhakti,4.21,Menunggu
+KRM-2026-5477,Nadia Siregar,Rizki Kurniawan,Gedung Rektorat Garuda,6.84,Menunggu
+KRM-2026-9850,Joko Kurniawan,Indra Siregar,Gedung Kesehatan Sehati,1.64,Menunggu
+KRM-2026-3538,Eka Nasution,Dewi Anggraini,Gedung Pertanian Lestari,6.51,Menunggu
+KRM-2026-7958,Citra Harahap,Rahmat Nasution,Gedung Pertanian Lestari,5.23,Menunggu
+KRM-2026-5478,Aisyah Siregar,Fajar Ramadhan,Gedung Psikologi Harmoni,8.23,Menunggu
+KRM-2026-2207,Maya Ramadhan,Siti Maulana,Kantin Sentral,10.52,Dalam Antrean
+KRM-2026-6990,Yuni Anggraini,Ahmad Sari,Gedung Kesehatan Sehati,5.66,Dalam Pengiriman
+KRM-2026-1533,Joko Fauzi,Taufik Siregar,Kantin Sentral,8.94,Menunggu
+KRM-2026-1349,Eka Hasibuan,Citra Ramadhan,Kantin Sentral,4.9,Dalam Antrean
+KRM-2026-6636,Wahyu Hasibuan,Taufik Sari,Gedung Pascasarjana Bhakti,3.77,Dalam Antrean
+KRM-2026-2857,Dewi Hasibuan,Citra Siregar,Masjid Al-Hikmah,13.23,Dalam Pengiriman
+KRM-2026-2560,Ahmad Hidayat,Yuni Anggraini,Gedung Teknik Komputasi,1.97,Menunggu
+KRM-2026-3482,Zahra Wulandari,Eka Sari,Student Center,3.58,Dalam Antrean
+KRM-2026-4679,Citra Fauzi,Rizki Fauzi,Gedung Kesehatan Sehati,11.88,Menunggu
+KRM-2026-7781,Taufik Pratama,Taufik Nasution,Gedung Ekonomi Samudra,0.59,Dalam Antrean
+KRM-2026-7033,Hana Kurniawan,Rizki Maulana,Laboratorium Terpadu,4.64,Menunggu
+KRM-2026-6026,Salsabila Saputra,Wahyu Anggraini,Klinik Kampus,3.76,Menunggu
+KRM-2026-7248,Nadia Hasibuan,Gilang Maulana,Student Center,4.99,Menunggu
+KRM-2026-6214,Zahra Harahap,Nadia Sari,Gedung Pascasarjana Bhakti,8.15,Terkirim
+KRM-2026-7444,Dewi Hasibuan,Eka Hasibuan,Gedung Teknik Komputasi,5.06,Menunggu
+KRM-2026-7285,Rahmat Ramadhan,Zahra Harahap,Gedung Hukum Keadilan,4.22,Dalam Antrean
+KRM-2026-3441,Rahmat Fauzi,Taufik Hasibuan,GOR Rajawali,4.14,Menunggu
+KRM-2026-7894,Nadia Harahap,Siti Hidayat,Gedung Rektorat Garuda,4.87,Menunggu
+KRM-2026-5256,Lestari Fauzi,Rahmat Sari,Masjid Al-Hikmah,7.68,Menunggu
+KRM-2026-4769,Hana Maulana,Ahmad Siregar,Laboratorium Terpadu,1.26,Dalam Antrean
+KRM-2026-1670,Ahmad Fauzi,Intan Nasution,Asrama Melati,1.0,Terkirim
+KRM-2026-8496,Budi Lubis,Intan Hidayat,Laboratorium Terpadu,3.36,Menunggu
+KRM-2026-3621,Khairul Nasution,Khairul Ramadhan,Gedung Hukum Keadilan,3.52,Dalam Pengiriman
+KRM-2026-7239,Zahra Hidayat,Joko Lubis,Gedung Teknik Komputasi,8.49,Menunggu
+KRM-2026-7344,Lestari Lubis,Lestari Pratama,Kantin Sentral,3.03,Terkirim
+KRM-2026-3431,Aisyah Siregar,Fajar Pratama,GOR Rajawali,3.28,Dalam Antrean
+KRM-2026-4593,Gilang Anggraini,Hana Fauzi,Perpustakaan Cakrawala,4.44,Dalam Pengiriman
+KRM-2026-8641,Maya Maulana,Ahmad Lubis,Gedung Pascasarjana Bhakti,10.35,Menunggu
+KRM-2026-4379,Ahmad Hasibuan,Joko Harahap,Gedung Ekonomi Samudra,9.04,Dalam Antrean
+KRM-2026-3968,Citra Lubis,Indra Putri,Klinik Kampus,7.88,Dalam Antrean
+KRM-2026-7070,Dewi Kurniawan,Rani Harahap,Gedung Pendidikan Pelita,4.91,Dalam Antrean
+KRM-2026-9403,Intan Maulana,Dewi Siregar,Aula Merdeka,5.59,Menunggu
+KRM-2026-2272,Yuni Sari,Budi Pratama,Masjid Al-Hikmah,3.8,Menunggu
+KRM-2026-8580,Joko Ramadhan,Budi Maulana,Gedung Rektorat Garuda,10.46,Dibatalkan
+KRM-2026-1015,Zahra Sari,Fajar Ramadhan,Klinik Kampus,5.82,Menunggu
+KRM-2026-4827,Fajar Kurniawan,Zahra Sari,Gedung Sains Terapan,7.83,Dibatalkan
+KRM-2026-1152,Fitri Saputra,Fajar Saputra,Perpustakaan Cakrawala,7.45,Terkirim
+KRM-2026-7010,Salsabila Hasibuan,Lestari Harahap,Asrama Melati,0.63,Menunggu
+KRM-2026-7721,Aisyah Anggraini,Rani Sari,Gedung Rektorat Garuda,3.45,Menunggu
+KRM-2026-1361,Zahra Ramadhan,Rani Nasution,Klinik Kampus,3.95,Terkirim
+KRM-2026-5248,Indra Harahap,Hana Hidayat,Gedung Sains Terapan,5.73,Menunggu
+KRM-2026-3921,Fitri Ramadhan,Eka Harahap,Kantin Sentral,5.41,Dibatalkan
+KRM-2026-7427,Fajar Nasution,Dimas Lubis,Gedung Kesehatan Sehati,6.69,Menunggu
+KRM-2026-3826,Intan Fauzi,Joko Maulana,Gedung Hukum Keadilan,2.14,Dalam Antrean
+KRM-2026-7030,Nadia Wulandari,Citra Saputra,Gedung Teknik Komputasi,3.17,Menunggu
+KRM-2026-3326,Ahmad Nasution,Rahmat Saputra,Gedung Rektorat Garuda,7.88,Terkirim
+KRM-2026-4621,Yuni Hasibuan,Rani Fauzi,Gedung Kesehatan Sehati,1.89,Menunggu
+KRM-2026-8490,Citra Wulandari,Hana Saputra,Masjid Al-Hikmah,9.2,Menunggu
+KRM-2026-8842,Lestari Pratama,Rani Hidayat,Perpustakaan Cakrawala,5.47,Menunggu
+KRM-2026-5973,Salsabila Saputra,Budi Saputra,Perpustakaan Cakrawala,4.25,Menunggu
+KRM-2026-6186,Siti Anggraini,Siti Fauzi,Gedung Rektorat Garuda,7.03,Dalam Antrean
+KRM-2026-8188,Budi Ramadhan,Dewi Putri,Gedung Teknik Komputasi,2.92,Menunggu
+KRM-2026-1180,Maya Kurniawan,Yuni Fauzi,Laboratorium Terpadu,6.84,Menunggu
+KRM-2026-9660,Aisyah Pratama,Dimas Wulandari,Gedung Hukum Keadilan,0.69,Dalam Antrean
+KRM-2026-9965,Siti Maulana,Eka Wulandari,Aula Merdeka,7.28,Menunggu
+KRM-2026-8815,Zahra Putri,Gilang Siregar,Gedung Pendidikan Pelita,4.87,Terkirim
+KRM-2026-8308,Eka Fauzi,Putra Pratama,Laboratorium Terpadu,2.2,Terkirim
+KRM-2026-8753,Salsabila Ramadhan,Rahmat Hasibuan,Aula Merdeka,1.24,Terkirim
+KRM-2026-4595,Khairul Harahap,Indra Fauzi,Gedung Rektorat Garuda,10.26,Menunggu
+KRM-2026-8119,Fajar Maulana,Rizki Pratama,Laboratorium Terpadu,7.01,Dalam Pengiriman
+KRM-2026-9007,Putra Saputra,Wahyu Saputra,Gedung Kesehatan Sehati,0.51,Menunggu
+KRM-2026-9539,Fajar Lubis,Yuni Saputra,Gedung Ekonomi Samudra,5.55,Dalam Pengiriman
+KRM-2026-5444,Zahra Harahap,Joko Fauzi,Gedung Kesehatan Sehati,5.4,Dalam Pengiriman
+KRM-2026-5102,Nadia Hasibuan,Maya Nasution,Gedung Kesehatan Sehati,5.93,Menunggu
+KRM-2026-9425,Budi Saputra,Khairul Hidayat,Gedung Hukum Keadilan,4.1,Menunggu
+KRM-2026-7442,Aisyah Ramadhan,Indra Lubis,Aula Merdeka,4.23,Menunggu
+KRM-2026-2702,Nadia Fauzi,Siti Ramadhan,Gedung Pascasarjana Bhakti,1.81,Menunggu
+KRM-2026-2013,Rizki Sari,Aisyah Fauzi,Gedung Teknik Komputasi,2.31,Dalam Antrean
+KRM-2026-1064,Dewi Pratama,Nadia Hidayat,Gedung Pendidikan Pelita,1.63,Dalam Antrean
+KRM-2026-2523,Aisyah Anggraini,Rahmat Harahap,Gedung Teknik Komputasi,8.44,Terkirim
+KRM-2026-7719,Lestari Maulana,Maya Saputra,Asrama Melati,8.57,Menunggu
+KRM-2026-6594,Budi Anggraini,Rizki Nasution,Gedung Psikologi Harmoni,4.25,Menunggu
+KRM-2026-9076,Rizki Maulana,Yuni Anggraini,Gedung Pascasarjana Bhakti,3.19,Menunggu
+KRM-2026-6159,Aisyah Fauzi,Ahmad Ramadhan,Gedung Psikologi Harmoni,3.21,Terkirim
+KRM-2026-8990,Joko Putri,Gilang Sari,Gedung Teknik Komputasi,4.03,Dalam Antrean
+KRM-2026-2273,Zahra Wulandari,Ahmad Wulandari,Laboratorium Terpadu,0.99,Menunggu
+KRM-2026-8257,Maya Siregar,Zahra Pratama,Gedung Kesehatan Sehati,5.59,Dalam Antrean
+KRM-2026-7518,Siti Wulandari,Lestari Fauzi,Klinik Kampus,3.57,Dalam Antrean
+KRM-2026-5838,Putra Lubis,Salsabila Nasution,Gedung Pendidikan Pelita,3.96,Dalam Antrean
+KRM-2026-8661,Intan Putri,Rizki Harahap,Gedung Pertanian Lestari,4.03,Menunggu
+KRM-2026-1340,Fitri Hidayat,Budi Anggraini,Asrama Melati,9.21,Terkirim
+KRM-2026-7826,Fajar Wulandari,Putra Maulana,Gedung Rektorat Garuda,6.45,Menunggu
+KRM-2026-3897,Salsabila Saputra,Citra Kurniawan,Gedung Sains Terapan,4.72,Dalam Antrean
+KRM-2026-4557,Intan Saputra,Dimas Nasution,Laboratorium Terpadu,12.99,Menunggu
+KRM-2026-8662,Putra Pratama,Lestari Pratama,Asrama Melati,2.59,Menunggu
+KRM-2026-3609,Rahmat Sari,Hana Putri,Gedung Ekonomi Samudra,0.85,Menunggu
+KRM-2026-6679,Taufik Siregar,Intan Fauzi,Gedung Ekonomi Samudra,4.45,Dalam Antrean
+KRM-2026-9758,Rani Putri,Lestari Wulandari,Gedung Pascasarjana Bhakti,1.6,Dibatalkan
+KRM-2026-6350,Aisyah Wulandari,Putra Lubis,Gedung Hukum Keadilan,12.51,Dalam Antrean
+KRM-2026-7143,Ahmad Kurniawan,Citra Hidayat,Laboratorium Terpadu,3.01,Dalam Antrean
+KRM-2026-6849,Gilang Fauzi,Siti Siregar,Klinik Kampus,3.82,Menunggu
+KRM-2026-8289,Rani Hasibuan,Fajar Fauzi,Student Center,10.5,Menunggu
+KRM-2026-9644,Rahmat Maulana,Dewi Kurniawan,Gedung Ekonomi Samudra,9.03,Menunggu
+KRM-2026-2930,Putra Anggraini,Ahmad Kurniawan,Perpustakaan Cakrawala,6.88,Dibatalkan
+KRM-2026-5084,Siti Wulandari,Yuni Saputra,Gedung Sains Terapan,5.33,Dalam Pengiriman
+KRM-2026-4737,Intan Siregar,Intan Kurniawan,Gedung Pendidikan Pelita,4.34,Dibatalkan
+KRM-2026-4178,Fajar Hidayat,Dimas Pratama,Gedung Hukum Keadilan,11.25,Menunggu
+KRM-2026-6755,Salsabila Kurniawan,Siti Siregar,Gedung Psikologi Harmoni,9.71,Menunggu
+KRM-2026-8484,Taufik Kurniawan,Zahra Ramadhan,Perpustakaan Cakrawala,2.32,Dalam Pengiriman
+KRM-2026-8313,Wahyu Saputra,Citra Wulandari,Gedung Hukum Keadilan,7.96,Dibatalkan
+KRM-2026-7331,Taufik Putri,Putra Harahap,Gedung Pascasarjana Bhakti,1.85,Dalam Antrean
+KRM-2026-9465,Lestari Siregar,Fitri Wulandari,Gedung Sains Terapan,5.27,Menunggu
+KRM-2026-2116,Dewi Fauzi,Siti Pratama,Student Center,11.75,Dalam Antrean
+KRM-2026-8907,Aisyah Hasibuan,Rizki Fauzi,Gedung Pendidikan Pelita,7.8,Dibatalkan
+KRM-2026-5228,Intan Saputra,Maya Maulana,Gedung Sains Terapan,3.16,Menunggu
+KRM-2026-6096,Yuni Siregar,Zahra Putri,Gedung Hukum Keadilan,2.75,Terkirim
+KRM-2026-7146,Salsabila Anggraini,Maya Hidayat,Gedung Rektorat Garuda,3.52,Dalam Pengiriman
+KRM-2026-3873,Eka Anggraini,Khairul Sari,Aula Merdeka,4.31,Dalam Antrean
+KRM-2026-3880,Khairul Saputra,Fajar Maulana,Kantin Sentral,2.48,Menunggu
+KRM-2026-5614,Ahmad Anggraini,Citra Nasution,Gedung Hukum Keadilan,6.2,Dalam Antrean
+KRM-2026-4919,Eka Kurniawan,Eka Ramadhan,Gedung Sains Terapan,6.29,Menunggu
+KRM-2026-8973,Budi Putri,Yuni Hidayat,Student Center,6.1,Terkirim
+KRM-2026-6680,Dimas Anggraini,Putra Siregar,Student Center,8.56,Menunggu
+KRM-2026-1940,Joko Siregar,Khairul Pratama,Aula Merdeka,4.64,Menunggu
+KRM-2026-7025,Wahyu Wulandari,Hana Nasution,Laboratorium Terpadu,2.0,Menunggu
+KRM-2026-5159,Salsabila Putri,Yuni Pratama,Perpustakaan Cakrawala,5.29,Dalam Pengiriman
+KRM-2026-2446,Intan Harahap,Eka Kurniawan,Perpustakaan Cakrawala,2.25,Dalam Pengiriman
+KRM-2026-7377,Fajar Lubis,Putra Siregar,Perpustakaan Cakrawala,2.62,Dalam Pengiriman
+KRM-2026-4562,Dewi Harahap,Rahmat Nasution,Gedung Ekonomi Samudra,4.32,Menunggu
+KRM-2026-5176,Khairul Kurniawan,Dewi Saputra,Gedung Psikologi Harmoni,4.93,Dalam Antrean
+KRM-2026-6579,Salsabila Saputra,Lestari Wulandari,Gedung Kesehatan Sehati,4.24,Dalam Antrean
+KRM-2026-9869,Wahyu Pratama,Fitri Ramadhan,Kantin Sentral,10.0,Menunggu
+KRM-2026-4338,Maya Maulana,Maya Hasibuan,Gedung Ekonomi Samudra,6.67,Dalam Antrean
+KRM-2026-2959,Dewi Nasution,Dimas Ramadhan,Kantin Sentral,12.36,Dalam Pengiriman
+KRM-2026-5033,Rahmat Nasution,Rani Wulandari,Laboratorium Terpadu,3.84,Menunggu
+KRM-2026-2623,Salsabila Nasution,Joko Pratama,Gedung Pendidikan Pelita,2.18,Dalam Antrean
+KRM-2026-9102,Rizki Nasution,Putra Ramadhan,Gedung Rektorat Garuda,7.71,Menunggu
+KRM-2026-2506,Eka Hasibuan,Fajar Anggraini,Gedung Psikologi Harmoni,4.53,Menunggu
+KRM-2026-5521,Yuni Hasibuan,Siti Saputra,Gedung Ekonomi Samudra,7.97,Menunggu
+KRM-2026-9662,Aisyah Hidayat,Rani Putri,Student Center,2.57,Dalam Antrean
+KRM-2026-3423,Khairul Ramadhan,Putra Putri,Laboratorium Terpadu,2.01,Menunggu
+KRM-2026-4149,Taufik Harahap,Taufik Lubis,Aula Merdeka,1.81,Dibatalkan
+KRM-2026-7577,Maya Pratama,Aisyah Sari,Student Center,4.9,Menunggu
+KRM-2026-5410,Rizki Pratama,Eka Fauzi,Asrama Melati,2.77,Menunggu
+KRM-2026-8029,Indra Pratama,Khairul Wulandari,Aula Merdeka,2.48,Dibatalkan
+KRM-2026-8458,Fajar Fauzi,Indra Harahap,Gedung Psikologi Harmoni,2.49,Menunggu
+KRM-2026-1482,Indra Lubis,Rani Kurniawan,Student Center,3.0,Dalam Pengiriman
+KRM-2026-4817,Rahmat Anggraini,Intan Nasution,GOR Rajawali,3.76,Dalam Antrean
+KRM-2026-2106,Indra Maulana,Citra Saputra,Gedung Sains Terapan,3.04,Menunggu
+KRM-2026-6206,Intan Hidayat,Zahra Kurniawan,Gedung Hukum Keadilan,3.46,Menunggu
+KRM-2026-6359,Gilang Nasution,Putra Siregar,Gedung Hukum Keadilan,2.95,Dalam Pengiriman
+KRM-2026-3233,Eka Ramadhan,Intan Putri,Gedung Teknik Komputasi,2.69,Dalam Antrean
+KRM-2026-5539,Budi Pratama,Siti Anggraini,Student Center,5.86,Dalam Antrean
+KRM-2026-2408,Nadia Saputra,Indra Pratama,Gedung Pascasarjana Bhakti,8.03,Menunggu
+KRM-2026-7822,Taufik Fauzi,Fitri Hidayat,Gedung Sains Terapan,9.76,Terkirim
+KRM-2026-9483,Aisyah Anggraini,Dimas Nasution,Gedung Pertanian Lestari,7.04,Dibatalkan
+KRM-2026-3328,Lestari Pratama,Siti Kurniawan,Gedung Hukum Keadilan,0.93,Dalam Antrean
+KRM-2026-8729,Siti Hasibuan,Siti Wulandari,Gedung Rektorat Garuda,9.38,Menunggu
+KRM-2026-9213,Zahra Anggraini,Lestari Saputra,Gedung Pascasarjana Bhakti,10.35,Dalam Pengiriman
+KRM-2026-9666,Siti Maulana,Gilang Maulana,Gedung Pertanian Lestari,8.08,Menunggu
+KRM-2026-1172,Wahyu Sari,Dimas Hidayat,Student Center,3.88,Dalam Antrean
+KRM-2026-5085,Fitri Putri,Nadia Siregar,Klinik Kampus,8.3,Menunggu
+KRM-2026-4046,Citra Ramadhan,Fajar Saputra,GOR Rajawali,6.25,Menunggu
+KRM-2026-6113,Citra Hasibuan,Eka Nasution,Gedung Ekonomi Samudra,10.43,Dalam Antrean
+KRM-2026-5185,Salsabila Hidayat,Taufik Pratama,Gedung Rektorat Garuda,0.92,Dalam Antrean
+KRM-2026-1081,Joko Maulana,Putra Lubis,Gedung Teknik Komputasi,2.19,Menunggu
+KRM-2026-5988,Budi Nasution,Maya Saputra,Gedung Pertanian Lestari,13.17,Dalam Pengiriman
+KRM-2026-1867,Ahmad Hidayat,Siti Siregar,Gedung Hukum Keadilan,3.21,Dalam Antrean
+KRM-2026-4512,Hana Sari,Ahmad Nasution,Gedung Hukum Keadilan,6.23,Dalam Antrean
+KRM-2026-2363,Dimas Wulandari,Gilang Nasution,Gedung Psikologi Harmoni,6.62,Dalam Pengiriman
+KRM-2026-3083,Citra Hidayat,Lestari Fauzi,Laboratorium Terpadu,7.88,Menunggu
+KRM-2026-6623,Yuni Lubis,Taufik Lubis,GOR Rajawali,4.37,Terkirim
+KRM-2026-8507,Rizki Ramadhan,Maya Lubis,Gedung Pascasarjana Bhakti,13.37,Menunggu
+KRM-2026-5104,Fajar Anggraini,Indra Fauzi,Perpustakaan Cakrawala,0.7,Menunggu
+KRM-2026-3220,Fitri Saputra,Putra Hidayat,Gedung Psikologi Harmoni,4.74,Dalam Pengiriman
+KRM-2026-8061,Joko Anggraini,Yuni Maulana,Aula Merdeka,3.96,Dalam Pengiriman
+KRM-2026-8750,Joko Lubis,Indra Harahap,Gedung Rektorat Garuda,5.11,Dalam Antrean
+KRM-2026-1578,Yuni Kurniawan,Salsabila Lubis,Gedung Pascasarjana Bhakti,7.24,Dalam Antrean
+KRM-2026-7416,Budi Fauzi,Aisyah Anggraini,Gedung Pertanian Lestari,4.98,Menunggu
+KRM-2026-2676,Gilang Anggraini,Zahra Kurniawan,Gedung Kesehatan Sehati,2.34,Dalam Antrean
+KRM-2026-5012,Rizki Maulana,Salsabila Maulana,Klinik Kampus,2.51,Dalam Antrean
+KRM-2026-8622,Dewi Saputra,Rani Putri,Gedung Kesehatan Sehati,1.38,Dibatalkan
+KRM-2026-1821,Taufik Sari,Fajar Harahap,Student Center,3.7,Dalam Antrean
+KRM-2026-3914,Fitri Lubis,Ahmad Ramadhan,Gedung Pertanian Lestari,1.65,Dalam Antrean
+KRM-2026-5885,Rizki Anggraini,Aisyah Harahap,Masjid Al-Hikmah,5.01,Menunggu
+KRM-2026-9156,Joko Maulana,Lestari Nasution,GOR Rajawali,2.28,Dalam Antrean
+KRM-2026-2474,Maya Nasution,Gilang Hasibuan,Gedung Psikologi Harmoni,2.63,Terkirim
+KRM-2026-4233,Siti Pratama,Ahmad Hasibuan,Student Center,5.51,Menunggu
+KRM-2026-3090,Nadia Hasibuan,Indra Wulandari,Kantin Sentral,3.36,Menunggu
+KRM-2026-2754,Wahyu Hidayat,Aisyah Harahap,Perpustakaan Cakrawala,6.07,Menunggu
+KRM-2026-6064,Fajar Kurniawan,Yuni Siregar,Gedung Psikologi Harmoni,6.81,Dalam Pengiriman
+KRM-2026-2313,Dewi Lubis,Fajar Hidayat,Student Center,2.4,Menunggu
+KRM-2026-4789,Rani Maulana,Intan Kurniawan,Student Center,3.29,Menunggu
+KRM-2026-8900,Dewi Kurniawan,Citra Fauzi,Asrama Melati,11.68,Dalam Antrean
+KRM-2026-8651,Hana Saputra,Rani Harahap,Gedung Sains Terapan,3.75,Dalam Pengiriman
+KRM-2026-7516,Nadia Putri,Yuni Ramadhan,Gedung Rektorat Garuda,9.65,Menunggu
+KRM-2026-2692,Intan Siregar,Citra Lubis,Gedung Pertanian Lestari,2.28,Terkirim
+KRM-2026-6745,Gilang Ramadhan,Maya Siregar,Kantin Sentral,6.88,Dalam Antrean
+KRM-2026-9816,Fajar Nasution,Citra Nasution,Gedung Psikologi Harmoni,5.49,Dalam Pengiriman
+KRM-2026-6711,Putra Sari,Budi Maulana,Masjid Al-Hikmah,6.5,Menunggu
+KRM-2026-1182,Fitri Harahap,Taufik Saputra,Gedung Teknik Komputasi,7.22,Menunggu
+KRM-2026-8174,Taufik Anggraini,Fitri Siregar,Gedung Sains Terapan,5.87,Dalam Antrean
+KRM-2026-2806,Citra Anggraini,Wahyu Anggraini,Gedung Pendidikan Pelita,4.06,Menunggu
+KRM-2026-2213,Wahyu Hidayat,Maya Harahap,Asrama Melati,6.17,Menunggu
+KRM-2026-7886,Aisyah Ramadhan,Dewi Harahap,GOR Rajawali,5.93,Dalam Pengiriman
+KRM-2026-7462,Hana Hidayat,Aisyah Pratama,Gedung Pascasarjana Bhakti,4.51,Menunggu
+KRM-2026-9332,Gilang Sari,Intan Wulandari,Gedung Sains Terapan,5.36,Dalam Antrean
+KRM-2026-8063,Joko Maulana,Putra Pratama,Perpustakaan Cakrawala,6.84,Menunggu
+KRM-2026-4012,Hana Siregar,Fajar Kurniawan,Gedung Pertanian Lestari,0.62,Dalam Antrean
+KRM-2026-4476,Ahmad Kurniawan,Intan Saputra,Gedung Rektorat Garuda,4.53,Dalam Pengiriman
+KRM-2026-1383,Fitri Fauzi,Hana Fauzi,Gedung Pendidikan Pelita,4.04,Dalam Pengiriman
+KRM-2026-6016,Khairul Anggraini,Rani Maulana,Perpustakaan Cakrawala,2.03,Menunggu
+KRM-2026-8583,Rahmat Maulana,Nadia Hidayat,Gedung Pertanian Lestari,7.61,Menunggu
+KRM-2026-3029,Wahyu Lubis,Maya Fauzi,Gedung Pascasarjana Bhakti,3.37,Menunggu
+KRM-2026-9272,Gilang Fauzi,Hana Saputra,Gedung Rektorat Garuda,10.45,Dalam Antrean
+KRM-2026-6212,Lestari Hidayat,Aisyah Saputra,Gedung Pascasarjana Bhakti,7.8,Menunggu
+KRM-2026-4018,Zahra Saputra,Khairul Fauzi,Laboratorium Terpadu,2.52,Menunggu
+KRM-2026-7971,Aisyah Fauzi,Aisyah Wulandari,Gedung Kesehatan Sehati,4.48,Dibatalkan
+KRM-2026-8898,Fajar Saputra,Maya Siregar,Perpustakaan Cakrawala,13.08,Dalam Pengiriman
+KRM-2026-3718,Nadia Fauzi,Rahmat Maulana,Gedung Pascasarjana Bhakti,4.66,Terkirim
+KRM-2026-3462,Budi Saputra,Rizki Maulana,Gedung Pascasarjana Bhakti,8.58,Dalam Pengiriman
+KRM-2026-1342,Yuni Saputra,Gilang Putri,Kantin Sentral,12.96,Terkirim
+KRM-2026-7078,Indra Wulandari,Salsabila Harahap,Laboratorium Terpadu,4.82,Menunggu
+KRM-2026-8347,Nadia Putri,Yuni Anggraini,Masjid Al-Hikmah,3.69,Menunggu
+KRM-2026-6629,Joko Nasution,Taufik Putri,Gedung Teknik Komputasi,10.32,Menunggu
+KRM-2026-2913,Fitri Saputra,Gilang Lubis,Asrama Melati,5.34,Menunggu
+KRM-2026-4707,Khairul Harahap,Intan Saputra,Masjid Al-Hikmah,4.62,Terkirim
+KRM-2026-1484,Dewi Wulandari,Aisyah Fauzi,Asrama Melati,3.94,Dalam Antrean
+KRM-2026-5336,Ahmad Fauzi,Budi Putri,Gedung Rektorat Garuda,7.93,Dalam Antrean
+KRM-2026-5037,Hana Putri,Fajar Siregar,Klinik Kampus,0.71,Menunggu
+KRM-2026-7646,Dimas Fauzi,Indra Lubis,Perpustakaan Cakrawala,1.85,Dalam Antrean
+KRM-2026-7059,Eka Siregar,Wahyu Lubis,Asrama Melati,1.75,Dalam Antrean
+KRM-2026-7720,Aisyah Fauzi,Dewi Wulandari,Gedung Kesehatan Sehati,3.7,Menunggu
+KRM-2026-3752,Yuni Kurniawan,Budi Hidayat,Perpustakaan Cakrawala,4.27,Menunggu
+KRM-2026-3022,Budi Kurniawan,Intan Pratama,Gedung Sains Terapan,5.27,Dalam Antrean
+KRM-2026-8860,Hana Sari,Salsabila Putri,Gedung Sains Terapan,5.67,Menunggu
+KRM-2026-8293,Yuni Hidayat,Ahmad Anggraini,Gedung Teknik Komputasi,1.0,Dibatalkan
+KRM-2026-2214,Dimas Siregar,Salsabila Pratama,GOR Rajawali,3.87,Menunggu
+KRM-2026-3889,Indra Maulana,Khairul Saputra,Gedung Rektorat Garuda,3.13,Dalam Antrean
+KRM-2026-2371,Yuni Pratama,Joko Anggraini,Gedung Pascasarjana Bhakti,8.51,Menunggu
+KRM-2026-1980,Fajar Saputra,Khairul Lubis,Student Center,6.1,Menunggu
+KRM-2026-8105,Taufik Sari,Taufik Kurniawan,GOR Rajawali,3.29,Menunggu

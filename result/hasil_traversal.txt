@@ -1,0 +1,7 @@
+Titik awal : Pos Utama
+Tujuan BFS : Gedung Psikologi Harmoni
+
+BFS urutan kunjungan: Pos Utama -> Gedung Rektorat Garuda -> Perpustakaan Cakrawala -> Student Center -> Aula Merdeka -> Gedung Pascasarjana Bhakti -> Gedung Teknik Komputasi -> Laboratorium Terpadu -> Masjid Al-Hikmah -> Kantin Sentral -> GOR Rajawali -> Gedung Ekonomi Samudra -> Gedung Pendidikan Pelita -> Gedung Sains Terapan -> Gedung Pertanian Lestari -> Gedung Hukum Keadilan -> Asrama Melati -> Gedung Psikologi Harmoni
+BFS rute: Pos Utama -> Gedung Rektorat Garuda -> Gedung Pascasarjana Bhakti -> Gedung Pendidikan Pelita -> Gedung Psikologi Harmoni (1080 m)
+
+DFS urutan kunjungan: Pos Utama -> Gedung Rektorat Garuda -> Perpustakaan Cakrawala -> Gedung Teknik Komputasi -> Gedung Sains Terapan -> Gedung Pertanian Lestari -> Asrama Melati -> GOR Rajawali -> Kantin Sentral -> Student Center -> Masjid Al-Hikmah -> Aula Merdeka -> Gedung Ekonomi Samudra -> Gedung Hukum Keadilan -> Gedung Pendidikan Pelita -> Gedung Psikologi Harmoni -> Gedung Kesehatan Sehati -> Klinik Kampus -> Gedung Pascasarjana Bhakti -> Laboratorium Terpadu

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "campuslogix"
+version = "0.1.0"
+description = "Sistem manajemen dan rute logistik kampus (Hash Table dan Graph)"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+campuslogix = "campuslogix.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

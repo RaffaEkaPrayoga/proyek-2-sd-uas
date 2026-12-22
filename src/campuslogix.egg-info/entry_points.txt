@@ -1,0 +1,2 @@
+[console_scripts]
+campuslogix = campuslogix.app:main
