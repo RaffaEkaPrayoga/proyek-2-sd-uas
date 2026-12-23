@@ -25,9 +25,11 @@ class LinkedList:
 
 
 class Queue(LinkedList):
+    # Menambahkan data ke belakang antrean.
     def enqueue(self, data):
         self.append(data)
 
+    # Mengambil dan menghapus data paling depan.
     def dequeue(self):
         if self.head is None:
             return None
@@ -38,7 +40,7 @@ class Queue(LinkedList):
         self.size -= 1
         return data
 
-
+    # Menghapus data dari antrean.
     def remove(self, data):
         prev, cur = None, self.head
         while cur:
@@ -59,10 +61,12 @@ class Stack:
     def __init__(self):
         self.top = None
 
+    # Menambahkan data ke atas stack.
     def push(self, data):
         node = Node(data)
         node.next, self.top = self.top, node
 
+    # Mengambil dan menghapus data paling atas.
     def pop(self):
         data = self.top.key
         self.top = self.top.next

@@ -1,7 +1,7 @@
 nomor_resi,pengirim,penerima,gedung_tujuan,berat_kg,status
 KRM-2026-1333,Intan Anggraini,Nadia Putri,Gedung Pascasarjana Bhakti,3.28,Terkirim
 KRM-2026-7430,Eka Ramadhan,Fajar Lubis,GOR Rajawali,9.83,Terkirim
-KRM-2026-6190,Citra Ramadhan,Dimas Maulana,Gedung Kesehatan Sehati,2.3,Dalam Antrean
+KRM-2026-6190,Citra Ramadhan,Dimas Maulana,Gedung Kesehatan Sehati,2.3,Terkirim
 KRM-2026-1573,Ahmad Hasibuan,Yuni Putri,Gedung Rektorat Garuda,12.12,Dalam Antrean
 KRM-2026-2903,Dewi Putri,Dimas Nasution,Student Center,2.79,Dalam Antrean
 KRM-2026-1052,Indra Ramadhan,Maya Lubis,Gedung Psikologi Harmoni,3.48,Menunggu
@@ -999,3 +999,4 @@ KRM-2026-3889,Indra Maulana,Khairul Saputra,Gedung Rektorat Garuda,3.13,Dalam An
 KRM-2026-2371,Yuni Pratama,Joko Anggraini,Gedung Pascasarjana Bhakti,8.51,Menunggu
 KRM-2026-1980,Fajar Saputra,Khairul Lubis,Student Center,6.1,Menunggu
 KRM-2026-8105,Taufik Sari,Taufik Kurniawan,GOR Rajawali,3.29,Menunggu
+KRM-2026-5148,Raffa,Putra,Gedung Hukum Keadilan,10.0,Menunggu
